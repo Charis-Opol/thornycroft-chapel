@@ -8,7 +8,8 @@ SYE3104 Software Project Management practical (Advent 2026). Project manager: Op
 ## Folders
 | Folder | Contents |
 | --- | --- |
-| `site/` | The deployed website (5 pages, admin, data, assets) |
+| `site/` | The deployed website (6 pages, data, assets) |
+| `tools/` | Page builder and automatic sermon fetcher |
 | `design/` | Wireframes and style guide |
 | `docs/` | Update guide for the chapel |
 | `tests/` | Test plan and dated results |
