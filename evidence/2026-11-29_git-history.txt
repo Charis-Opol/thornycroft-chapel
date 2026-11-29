@@ -1,3 +1,56 @@
+a015253  2026-11-29 21:52:31 +0300  Show chaplaincy offices at Bishop Tucker Building and point directions there
+
+ README.md                                          |   6 ++
+ docs/ThornyCroft_Update_Guide.docx                 | Bin 21758 -> 21758 bytes
+ evidence/2026-11-29_build/about_1366.jpg           | Bin 83249 -> 83185 bytes
+ evidence/2026-11-29_build/about_360.jpg            | Bin 37343 -> 37355 bytes
+ evidence/2026-11-29_build/contact_1366.jpg         | Bin 94980 -> 95151 bytes
+ evidence/2026-11-29_build/contact_360.jpg          | Bin 40881 -> 41232 bytes
+ evidence/2026-11-29_build/gallery-events_1366.jpg  | Bin 86288 -> 86308 bytes
+ evidence/2026-11-29_build/gallery-events_360.jpg   | Bin 38476 -> 38474 bytes
+ evidence/2026-11-29_build/index_1366.jpg           | Bin 89791 -> 97017 bytes
+ evidence/2026-11-29_build/index_360.jpg            | Bin 37654 -> 33721 bytes
+ evidence/2026-11-29_build/sanctuary_1366.jpg       | Bin 106343 -> 106363 bytes
+ evidence/2026-11-29_build/sanctuary_360.jpg        | Bin 33785 -> 33791 bytes
+ evidence/2026-11-29_build/services_1366.jpg        | Bin 82161 -> 82231 bytes
+ evidence/2026-11-29_build/services_360.jpg         | Bin 36674 -> 36710 bytes
+ evidence/2026-11-29_git-history.txt                |  47 +++++++++++
+ ...ARIS_ThornyCroft_Build_Plan_and_Asset_List.docx | Bin 19400 -> 19400 bytes
+ ...OPOL_CHARIS_ThornyCroft_Communication_Plan.docx | Bin 25255 -> 25255 bytes
+ .../OPOL_CHARIS_ThornyCroft_Project_Charter.docx   | Bin 30994 -> 30994 bytes
+ ...yCroft_Requirements_and_Content_Collection.docx | Bin 29796 -> 29796 bytes
+ .../OPOL_CHARIS_ThornyCroft_Risk_Register.docx     | Bin 25473 -> 25473 bytes
+ ...OL_CHARIS_ThornyCroft_Stakeholder_Register.docx | Bin 25280 -> 25280 bytes
+ pm/01-planning/OPOL_CHARIS_ThornyCroft_WBS.docx    | Bin 26346 -> 26346 bytes
+ pm/01-planning/ThornyCroft_Budget.xlsx             | Bin 14540 -> 14536 bytes
+ pm/01-planning/ThornyCroft_Schedule_Gantt.xlsx     | Bin 38374 -> 38362 bytes
+ .../OPOL_CHARIS_ThornyCroft_Change_Log.docx        | Bin 23151 -> 23221 bytes
+ .../OPOL_CHARIS_ThornyCroft_Issue_Log.docx         | Bin 24858 -> 24858 bytes
+ .../OPOL_CHARIS_ThornyCroft_Progress_Update_1.docx | Bin 22123 -> 22123 bytes
+ .../OPOL_CHARIS_ThornyCroft_Progress_Update_2.docx | Bin 22128 -> 22128 bytes
+ ...HARIS_ThornyCroft_Quality_and_Test_Results.docx | Bin 23126 -> 23126 bytes
+ ...OL_CHARIS_ThornyCroft_Status_Report_Day_12.docx | Bin 22879 -> 22879 bytes
+ .../OPOL_CHARIS_ThornyCroft_Acceptance_Record.docx | Bin 21677 -> 21677 bytes
+ .../OPOL_CHARIS_ThornyCroft_Archive_Index.docx     | Bin 21854 -> 21854 bytes
+ .../OPOL_CHARIS_ThornyCroft_Handover_Record.docx   | Bin 22021 -> 22021 bytes
+ .../OPOL_CHARIS_ThornyCroft_Lessons_Learned.docx   | Bin 21754 -> 21754 bytes
+ ...ThornyCroft_Planned_vs_Actual_and_Payments.docx | Bin 21521 -> 21521 bytes
+ ...ARIS_ThornyCroft_Key_Decisions_and_Defence.docx | Bin 23970 -> 23970 bytes
+ report/OPOL_CHARIS_SYE3104_Final_Report_DRAFT.docx | Bin 369027 -> 377035 bytes
+ report/OPOL_CHARIS_SYE3104_Final_Report_DRAFT.pdf  | Bin 625897 -> 629255 bytes
+ site/about.html                                    |   5 +-
+ site/assets/css/styles.css                         |   2 +-
+ site/assets/js/main.js                             |   2 +
+ site/contact.html                                  |   7 +-
+ site/gallery-events.html                           |   1 +
+ site/index.html                                    |   3 +-
+ site/sanctuary.html                                |   1 +
+ site/services.html                                 |   3 +-
+ ...L_CHARIS_ThornyCroft_Test_Plan_and_Results.docx | Bin 22191 -> 22191 bytes
+ tests/results/2026-11-29_local-checks.json         |  90 +++++++++++----------
+ tests/test-plan.md                                 |   2 +-
+ tools/build-pages.mjs                              |  13 +--
+ 50 files changed, 125 insertions(+), 57 deletions(-)
 5f58ece  2026-11-29 21:36:46 +0300  Record exam delays, level home page doors, add core values, standardise documents
 
  README.md                                          |  21 +++++++
