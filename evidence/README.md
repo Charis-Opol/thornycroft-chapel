@@ -10,6 +10,7 @@ Add originals, dated, with phone numbers, emails and other people's messages hid
 | `2026-11-27_progress-update-2` | Sent emails for updates 1 and 2, if they were sent | To add, or leave empty |
 | `2026-11-29_build` | Screens of every page | Filed |
 | `2026-11-29_git-history.txt` | Commit list | Filed |
+| `2026-11-29_exam-timetable` | Examination timetable, cause of the delay (I19) | To add |
 | `2026-11-29_trello` | Board screenshot or export | To add |
 | `2026-11-30_preview` | Chaplain preview, approval, live site, phone tests | Due |
 | `2026-12-01_acceptance` | Acceptance message, signed handover | Due |

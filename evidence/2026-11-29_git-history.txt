@@ -1,3 +1,61 @@
+04f23aa  2026-11-29 19:55:18 +0300  Updated project management work.
+
+ README.md                                          |  11 +-
+ design/style-guide.md                              |  23 +-
+ evidence/2026-11-17_scope-approval/README.md       |  18 +
+ evidence/2026-11-29_build/about_1366.jpg           | Bin 0 -> 83220 bytes
+ evidence/2026-11-29_build/about_360.jpg            | Bin 0 -> 37343 bytes
+ evidence/2026-11-29_build/admin_login_1366.jpg     | Bin 0 -> 31417 bytes
+ evidence/2026-11-29_build/contact_1366.jpg         | Bin 0 -> 95139 bytes
+ evidence/2026-11-29_build/contact_360.jpg          | Bin 0 -> 41007 bytes
+ evidence/2026-11-29_build/gallery-events_1366.jpg  | Bin 0 -> 86295 bytes
+ evidence/2026-11-29_build/gallery-events_360.jpg   | Bin 0 -> 38495 bytes
+ evidence/2026-11-29_build/index_1366.jpg           | Bin 0 -> 95491 bytes
+ evidence/2026-11-29_build/index_360.jpg            | Bin 0 -> 33729 bytes
+ evidence/2026-11-29_build/sanctuary_1366.jpg       | Bin 0 -> 106345 bytes
+ evidence/2026-11-29_build/sanctuary_360.jpg        | Bin 0 -> 33785 bytes
+ evidence/2026-11-29_build/services_1366.jpg        | Bin 0 -> 82334 bytes
+ evidence/2026-11-29_build/services_360.jpg         | Bin 0 -> 36697 bytes
+ evidence/2026-11-29_git-history.txt                | 282 ++++++++++++
+ evidence/2026-11-29_trello/README.md               |   1 +
+ evidence/2026-11-30_preview/README.md              |   1 +
+ evidence/2026-12-01_acceptance/README.md           |   1 +
+ evidence/README.md                                 |  15 +
+ netlify/lib/sermons.mjs                            |  11 +-
+ ...ARIS_ThornyCroft_Build_Plan_and_Asset_List.docx | Bin 17485 -> 17767 bytes
+ ...OPOL_CHARIS_ThornyCroft_Communication_Plan.docx | Bin 21612 -> 23350 bytes
+ .../OPOL_CHARIS_ThornyCroft_Project_Charter.docx   | Bin 29259 -> 30429 bytes
+ ...yCroft_Requirements_and_Content_Collection.docx | Bin 25206 -> 27090 bytes
+ .../OPOL_CHARIS_ThornyCroft_Risk_Register.docx     | Bin 21676 -> 23445 bytes
+ ...OL_CHARIS_ThornyCroft_Stakeholder_Register.docx | Bin 22354 -> 23512 bytes
+ pm/01-planning/OPOL_CHARIS_ThornyCroft_WBS.docx    | Bin 22811 -> 23712 bytes
+ pm/01-planning/ThornyCroft_Budget.xlsx             | Bin 7332 -> 13851 bytes
+ pm/01-planning/ThornyCroft_Schedule_Gantt.xlsx     | Bin 21132 -> 37544 bytes
+ .../OPOL_CHARIS_ThornyCroft_Change_Log.docx        | Bin 0 -> 21519 bytes
+ .../OPOL_CHARIS_ThornyCroft_Issue_Log.docx         | Bin 0 -> 21994 bytes
+ .../OPOL_CHARIS_ThornyCroft_Progress_Update_1.docx | Bin 0 -> 20889 bytes
+ .../OPOL_CHARIS_ThornyCroft_Progress_Update_2.docx | Bin 0 -> 20892 bytes
+ ...HARIS_ThornyCroft_Quality_and_Test_Results.docx | Bin 0 -> 21832 bytes
+ ...OL_CHARIS_ThornyCroft_Status_Report_Day_12.docx | Bin 0 -> 20691 bytes
+ .../OPOL_CHARIS_ThornyCroft_Acceptance_Record.docx | Bin 0 -> 20473 bytes
+ .../OPOL_CHARIS_ThornyCroft_Archive_Index.docx     | Bin 0 -> 20609 bytes
+ .../OPOL_CHARIS_ThornyCroft_Handover_Record.docx   | Bin 0 -> 20789 bytes
+ .../OPOL_CHARIS_ThornyCroft_Lessons_Learned.docx   | Bin 0 -> 20464 bytes
+ ...ThornyCroft_Planned_vs_Actual_and_Payments.docx | Bin 0 -> 20305 bytes
+ pm/04-defence/key-decisions-cheatsheet.md          |  44 ++
+ report/OPOL_CHARIS_SYE3104_Final_Report_DRAFT.docx | Bin 0 -> 372700 bytes
+ report/OPOL_CHARIS_SYE3104_Final_Report_DRAFT.pdf  | Bin 0 -> 664963 bytes
+ report/author_queries.md                           |  21 +
+ site/assets/img/gallery/children-chairs.webp       | Bin 347198 -> 282456 bytes
+ site/assets/img/gallery/children-read.webp         | Bin 344116 -> 280804 bytes
+ site/data/videos.json                              |   2 -
+ site/gallery-events.html                           |   2 +-
+ tests/results/2026-11-29_admin-rules-tests.txt     |  18 +
+ tests/results/2026-11-29_load-times.json           |  51 +++
+ tests/results/2026-11-29_local-checks.json         | 472 +++++++++++++++++++++
+ tests/results/2026-11-29_youtube-links.json        |   9 +
+ tests/test-plan.md                                 |  26 +-
+ 55 files changed, 997 insertions(+), 11 deletions(-)
 1986350  2026-11-29 19:15:41 +0300  Add chapel admin, Netlify hosting and updated photos
 
  .github/workflows/fetch-sermons.yml             |   26 -

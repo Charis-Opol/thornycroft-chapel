@@ -268,12 +268,11 @@ p{text-wrap:pretty}
 .strands .arch{aspect-ratio:4/5;margin-bottom:22px}
 .strands h3{font-size:2.1rem;margin-bottom:8px}
 .lead{display:grid;gap:0;border-top:2px solid var(--night);margin-top:48px}
-.lead li{display:grid;grid-template-columns:76px 1.3fr 1fr auto;gap:28px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line);transition:background .3s,padding .4s var(--ease)}
+.lead li{display:grid;grid-template-columns:76px 1.3fr 1fr;gap:28px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line);transition:background .3s,padding .4s var(--ease)}
 .lead li:hover{background:var(--sky);padding-inline:20px}
 .lead .mono{width:68px;height:84px;border-radius:99px 99px 0 0;background:var(--blue);color:#fff;display:grid;place-items:center;font:600 1.5rem var(--display);padding-top:10px}
 .lead li:nth-child(even) .mono{background:var(--magenta)}
 .lead h3{font-size:1.65rem}
-.lead a{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
 .expect{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,90px);align-items:center}
 .expect .arch{aspect-ratio:4/5;max-height:680px;width:100%}
 .expect dl{margin-top:32px}
@@ -479,3 +478,18 @@ p{text-wrap:pretty}
 .news p{margin-top:6px;white-space:pre-line;max-width:68ch;overflow-wrap:anywhere}
 .news .tlink{display:inline-block;margin-top:10px}
 @media(max-width:760px){.news .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* Email and giving */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+button.btn{font-family:inherit;cursor:pointer}
+.mailbig{display:inline-block;margin-top:30px;font:600 clamp(1.6rem,4.6vw,3.6rem)/1.15 var(--display);letter-spacing:-.01em;color:var(--blue);text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:5px;text-underline-offset:10px}
+.mailbig:hover{color:var(--magenta)}
+.give .lede{margin-top:20px}
+.gives{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,2.6vw,36px);margin-top:46px}
+.gv{background:#fff;color:var(--ink);border-radius:4px;border-top:8px solid var(--gold);padding:clamp(26px,3.6vw,48px);display:flex;flex-direction:column}
+.gv h3{font-size:2.1rem;color:var(--night);margin-bottom:12px}
+.gv .btns{margin-top:auto;padding-top:28px}
+.digits{display:flex;gap:clamp(4px,.6vw,9px);margin-top:26px}
+.digits span{flex:1;max-width:62px;aspect-ratio:3/4;display:grid;place-items:center;background:var(--sky);border-radius:4px;font:700 clamp(1.5rem,3vw,2.5rem) var(--display);color:var(--night)}
+.acct{margin-top:26px;font:700 clamp(1.7rem,3.2vw,2.7rem)/1.1 var(--display);color:var(--night);font-variant-numeric:tabular-nums}
+@media(max-width:760px){.gives{grid-template-columns:minmax(0,1fr)}}

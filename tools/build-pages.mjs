@@ -65,11 +65,11 @@ ${body}
     </div>
     <div>
       <h2>Sundays</h2>
-      <ul><li>1st Service, 7:30 am</li><li>2nd Service, 9:30 am at Nkoyoyo Hall</li><li>Children’s &amp; Teens Church, 9:30 am at the Bishop Tucker Building</li><li><a href="services.html">See the whole week</a></li><li><a href="contact.html#directions">Directions</a></li></ul>
+      <ul><li>1st Service, 7:30 am at Nkoyoyo Hall</li><li>2nd Service, 9:30 am at Nkoyoyo Hall</li><li>Children’s &amp; Teens Church, 9:30 am at the Bishop Tucker Building</li><li><a href="services.html">See the whole week</a></li><li><a href="contact.html#directions">Directions</a></li></ul>
     </div>
     <div>
       <h2>Stay close</h2>
-      <ul><li><a href="https://www.youtube.com/ThornyCroftChapel">YouTube: ThornyCroft Chapel</a></li><li><a href="https://www.youtube.com/@TCKchapel">YouTube: TCKchapel</a></li><li><a href="contact.html">Speak to a chaplain</a></li><li><a href="sanctuary.html">The new sanctuary</a></li></ul>
+      <ul><li><a href="https://www.youtube.com/ThornyCroftChapel">YouTube: ThornyCroft Chapel</a></li><li><a href="https://www.youtube.com/@TCKchapel">YouTube: TCKchapel</a></li><li><a href="contact.html#email">Send us an email</a></li><li><a href="about.html#give">Giving</a></li><li><a href="sanctuary.html">The new sanctuary</a></li></ul>
     </div>
   </div>
   <div class="wrap base"><p>Thornycroft Chapel Kyaggwe, the chapel of Uganda Christian University.</p></div>
@@ -92,7 +92,7 @@ const MIN = [
   ['discipleship', 'Discipleship', 'Growing up in Christ together, one open Bible and one table at a time.', im('disc-study', 'Students studying open Bibles around a long table', '', '-s')],
   ['missions', 'Missions', 'Taking the good news beyond the campus gate, and giving students a way to go.', im('mission-team', 'The mission team standing on the lawn in front of a brick building', '', '-s')],
   ['regional', 'Regional & Faculty Fellowships', 'A home from home for students, gathered with others from the same part of the country or the same faculty.', ART('#c9165f')],
-  ['youth', 'Youth Ministry', 'Young people meeting under the trees to pray, play and open the Bible together.', im('youth-circle', 'Youth sitting in a circle under the trees', '', '-s')],
+  ['youth', 'Youth Ministry', 'Young people meeting under the trees to pray, play and open the Bible together.', im('youth-bench', 'Young people smiling together on benches under the trees', 'style="object-position:100% 50%"', '-s')],
   ['mothers', 'Mothers’ Union & CWF', 'The Mothers’ Union and Christian Women Fellowship: women of the chapel praying, serving and raising families in faith.', im('mu-stage', 'Women of the Mothers’ Union and Christian Women Fellowship in green on stage', '', '-s')],
   ['fathers', 'Fathers’ Union', 'Men of the chapel meeting to learn, pray and strengthen their families.', im('fathers-man-talk', 'Two men on stage at the Fathers’ Union Man to Man talk', '', '-s')],
   ['camps', 'Children and Youth Camps', 'Days away for Scripture, prayer and friendship that last long after everyone goes home.', im('camp-arrive', 'Young people arriving at camp with their bags', '', '-s')]
@@ -102,14 +102,15 @@ const VID = JSON.parse(fs.readFileSync(OUT + 'data/videos.json', 'utf8'));
 const MN = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const vid = v => `<a class="vid" data-yt="${v.id}" data-c="${v.category}" href="https://www.youtube.com/watch?v=${v.id}"><span class="fr"><img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="" loading="lazy" width="480" height="270"><span class="pl"><svg viewBox="0 0 20 22" aria-hidden="true"><path fill="#fff" d="M0 0l20 11L0 22z"/></svg></span></span><span><span class="t">${v.title}</span><span class="d">${[v.speaker, (([y, m, d]) => `${+d} ${MN[m - 1]} ${y}`)(v.date.split('-'))].filter(Boolean).join(', ')}</span></span></a>`;
 
+const MAIL = 'Chaplaincy_admin@ucu.ac.ug';
 /* Static week, so the timetable is readable without JavaScript */
-const WEEK = `<div class="days">${[['Sunday', ['7:30 to 9:30 am|1st Service|', '9:30 to 11:30 am|2nd Service|Nkoyoyo Hall', '9:30 to 11:30 am|Children’s &amp; Teens Church|Bishop Tucker Building']], ['Monday', ['1:00 pm|Lunch Hour Fellowship|UCU Chapel']], ['Tuesday', ['12:00 to 1:00 pm|Community Worship|Nkoyoyo Hall']], ['Wednesday', ['1:00 pm|Lunch Hour Fellowship|UCU Chapel']], ['Thursday', ['12:00 to 1:00 pm|Community Worship|Nkoyoyo Hall']], ['Friday', ['1:00 pm|Lunch Hour Fellowship|UCU Chapel', '7:30 pm|MUCUF Fellowship|Nkoyoyo Hall<br>Last Friday of the month']], ['Saturday', []]].map(([d, l]) => `<div class="day"><h3>${d}</h3>${l.length ? `<ul>${l.map(x => { const [t, n, v] = x.split('|'); return `<li><time>${t}</time><b>${n}</b>${v}</li>`; }).join('')}</ul>` : '<p class="none">No regular gathering</p>'}</div>`).join('')}</div>`;
+const WEEK = `<div class="days">${[['Sunday', ['7:30 to 9:30 am|1st Service|Nkoyoyo Hall', '9:30 to 11:30 am|2nd Service|Nkoyoyo Hall', '9:30 to 11:30 am|Children’s &amp; Teens Church|Bishop Tucker Building']], ['Monday', ['1:00 pm|Lunch Hour Fellowship|UCU Chapel']], ['Tuesday', ['12:00 to 1:00 pm|Community Worship|Nkoyoyo Hall']], ['Wednesday', ['1:00 pm|Lunch Hour Fellowship|UCU Chapel']], ['Thursday', ['12:00 to 1:00 pm|Community Worship|Nkoyoyo Hall']], ['Friday', ['1:00 pm|Lunch Hour Fellowship|UCU Chapel', '7:30 pm|MUCUF Fellowship|Nkoyoyo Hall<br>Last Friday of the month']], ['Saturday', []]].map(([d, l]) => `<div class="day"><h3>${d}</h3>${l.length ? `<ul>${l.map(x => { const [t, n, v] = x.split('|'); return `<li><time>${t}</time><b>${n}</b>${v}</li>`; }).join('')}</ul>` : '<p class="none">No regular gathering</p>'}</div>`).join('')}</div>`;
 const phero = (h1, lede, img, alt) => `<section class="phero">${HILL}<div class="wrap"><div><h1>${h1}</h1><p class="lede">${lede}</p></div><div class="disc"><img src="${IMG}${img}.webp" alt="${alt}" width="640" height="640" fetchpriority="high"></div></div></section>`;
 
 const DIRS = `<div class="dirs" id="directions">
   <div class="pick"><h2>Find your way</h2>
     <div class="chips" role="group" aria-label="Choose a venue"><button type="button" aria-pressed="true" data-q="0.3570461,32.7413011">Nkoyoyo Hall</button><button type="button" aria-pressed="false" data-q="0.3547018,32.7404120">Bishop Tucker Building</button><button type="button" aria-pressed="false" data-q="0.3547018,32.7404120">UCU Chapel</button></div>
-    <div class="how" data-for="0"><h3>Nkoyoyo Hall</h3><p>2nd Sunday Service, Community Worship and MUCUF Fellowship. The hall is on Mukono Hill, on the UCU main campus, off Bishop Tucker Road.</p><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=0.3570461,32.7413011">Directions to Nkoyoyo Hall</a></div>
+    <div class="how" data-for="0"><h3>Nkoyoyo Hall</h3><p>Both Sunday services, Community Worship and MUCUF Fellowship. The hall is on Mukono Hill, on the UCU main campus, off Bishop Tucker Road.</p><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=0.3570461,32.7413011">Directions to Nkoyoyo Hall</a></div>
     <div class="how" data-for="1"><h3>Bishop Tucker Building</h3><p>Children’s and Teens Church. Come to the UCU main campus on Mukono Hill, then ask at the gate for the Bishop Tucker Building.</p><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Bishop+Tucker+Building+Uganda+Christian+University+Mukono">Directions to Bishop Tucker Building</a></div>
     <div class="how" data-for="2"><h3>UCU Chapel</h3><p>Lunch Hour Fellowships. Come to the UCU main campus on Mukono Hill, then ask at the gate for the chapel.</p><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Uganda+Christian+University+Mukono">Directions to UCU Chapel</a></div>
   </div>
@@ -136,7 +137,7 @@ page('index', 'Thornycroft Chapel Kyaggwe | Uganda Christian University', 'Worsh
     </div>
   </div>
   <div class="next">${CAP}<div class="wrap">
-    <div class="times"><span class="lab">Sunday services</span><ul><li><b>7:30 am</b> 1st Service</li><li><b>9:30 am</b> 2nd Service, Nkoyoyo Hall</li><li><b>9:30 am</b> Children &amp; Teens, Bishop Tucker Building</li></ul></div>
+    <div class="times"><span class="lab">Sunday services</span><ul><li><b>7:30 am</b> 1st Service, Nkoyoyo Hall</li><li><b>9:30 am</b> 2nd Service, Nkoyoyo Hall</li><li><b>9:30 am</b> Children &amp; Teens, Bishop Tucker Building</li></ul></div>
     <div class="soon"><span class="lab">Every week</span><strong>Join us</strong><span class="w"></span></div><div class="count"></div></div></div>
 </section>
 
@@ -152,7 +153,7 @@ page('index', 'Thornycroft Chapel Kyaggwe | Uganda Christian University', 'Worsh
 
 <section class="sec on-blue sunday" id="sunday"><div class="wrap"><h2 data-r>This Sunday</h2>
   <div class="bells">
-    <article data-r="arch"><b>7:30</b><span>to 9:30 am</span><h3>1st Service</h3></article>
+    <article data-r="arch"><b>7:30</b><span>to 9:30 am</span><h3>1st Service</h3><p>Nkoyoyo Hall</p></article>
     <article data-r="arch" style="--i:1"><b>9:30</b><span>to 11:30 am</span><h3>2nd Service</h3><p>Nkoyoyo Hall</p></article>
     <article data-r="arch" style="--i:2"><b>9:30</b><span>to 11:30 am</span><h3>Children &amp; Teens</h3><p>Bishop Tucker Building</p></article>
   </div>
@@ -186,9 +187,20 @@ page('index', 'Thornycroft Chapel Kyaggwe | Uganda Christian University', 'Worsh
 </section>`, `  <link rel="preload" as="image" href="assets/img/hero/drums.webp">\n`);
 
 /* ---------- About ---------- */
-const LEAD = [['PS', 'Rev. Canon Eng. Paul W. Ssembiro', 'University Chaplain', 'Main Campus', '0772508937'], ['MM', 'Rev. Misuseera Mukaddeayigga', 'Assistant Chaplain', 'Main Campus', '0780292147'], ['CO', 'Rev. Caroline Adul Ogweng', 'Assistant Chaplain', 'Kampala Campus', '0777325761'], ['FO', 'Rev. Francis Osire', 'Assistant Chaplain', 'School of Medicine &amp; Dentistry', '0700811177'], ['FS', 'Rev. Dr. Feta Simon', 'Assistant Chaplain', '', '0702476415']];
-const tel = t => `<a href="tel:+256${t.slice(1)}">${t.slice(0, 4)} ${t.slice(4, 7)} ${t.slice(7)}</a>`;
-const LEADS = `<ul class="lead">${LEAD.map(([m, n, r, p, t]) => `<li><span class="mono" aria-hidden="true">${m}</span><h3>${n}</h3><span>${r}${p ? `<br>${p}` : ''}</span>${tel(t)}</li>`).join('')}</ul>`;
+const LEAD = [['PS', 'Rev. Canon Eng. Paul W. Ssembiro', 'University Chaplain', 'Main Campus'], ['MM', 'Rev. Misuseera Mukaddeayigga', 'Assistant Chaplain', 'Main Campus'], ['CO', 'Rev. Caroline Adul Ogweng', 'Assistant Chaplain', 'Kampala Campus'], ['FO', 'Rev. Francis Osire', 'Assistant Chaplain', 'School of Medicine &amp; Dentistry'], ['FS', 'Rev. Dr. Feta Simon', 'Assistant Chaplain', '']];
+const LEADS = `<ul class="lead">${LEAD.map(([m, n, r, p]) => `<li><span class="mono" aria-hidden="true">${m}</span><h3>${n}</h3><span>${r}${p ? `<br>${p}` : ''}</span></li>`).join('')}</ul>`;
+/* Giving details: copied from the chapel's Giving Options card, 29 Nov 2026 */
+const MERCHANT = '1171957', ACCOUNT = '1006 201 407 296';
+const GIVE = `<section class="sec on-magenta give" id="give"><div class="wrap">
+  <h2 data-r>Giving</h2><p class="lede">Two ways to support the work of the chapel.</p>
+  <div class="gives">
+    <article class="gv"><h3>Airtel Pay</h3><p>Dial <a class="tlink" href="tel:*185*9%23">*185*9#</a> on your Airtel line and use this merchant code.</p>
+      <p class="digits" aria-label="Merchant code ${MERCHANT}">${[...MERCHANT].map(d => `<span aria-hidden="true">${d}</span>`).join('')}</p>
+      <div class="btns plain"><button class="btn line" type="button" data-copy="${MERCHANT}">Copy code</button></div></article>
+    <article class="gv"><h3>Equity Bank</h3><p>Account name<br><b>Thornycroft Chapel Kyaggwe UCU</b></p>
+      <p class="acct"><span class="vh">Account number </span>${ACCOUNT}</p>
+      <div class="btns plain"><button class="btn line" type="button" data-copy="${ACCOUNT.replace(/ /g, '')}">Copy account number</button></div></article>
+  </div></div></section>`;
 page('about', 'About | Thornycroft Chapel Kyaggwe', 'The vision, mission and chaplaincy team of Thornycroft Chapel Kyaggwe at Uganda Christian University.', `
 ${phero('Who we are', 'The worshipping community of Uganda Christian University, for students and all God’s people.', 'teens-chapel', 'A service inside the vaulted brick chapel, light falling through tall arched windows')}
 <section class="sec on-night creed"><div class="wrap">
@@ -196,7 +208,7 @@ ${phero('Who we are', 'The worshipping community of Uganda Christian University,
   <div><h2>Our mission</h2><p>To minister to university students and all God’s people through pastoral care, evangelism, and discipleship.</p></div>
 </div></section>
 <section class="sec"><div class="wrap"><div class="strands">
-  <article>${arch('prayer-raise', 'A chaplain leading prayer with a hand raised')}<h3>Pastoral care</h3><p>Chaplains who listen, pray and walk with you. Their numbers are on this page, so please use them.</p></article>
+  <article>${arch('prayer-raise', 'A chaplain leading prayer with a hand raised')}<h3>Pastoral care</h3><p>Chaplains who listen, pray and walk with you. Write to us whenever you need one.</p></article>
   <article>${arch('alpha-host', 'Students hosting an Alpha session', 1)}<h3>Evangelism</h3><p>Sharing the good news on campus and beyond it, through Alpha, missions and everyday friendship.</p></article>
   <article>${arch('disc-read', 'Students reading the Bible together', 2)}<h3>Discipleship</h3><p>Learning to follow Jesus together, in cells, around tables and over open Bibles.</p></article>
 </div></div></section>
@@ -204,11 +216,12 @@ ${phero('Who we are', 'The worshipping community of Uganda Christian University,
 <section class="sec"><div class="wrap expect">
   <div class="trio">${arch('choir-men', 'Choir members in purple robes')}${arch('alpha-read', 'A student reading at a chapel gathering', 1)}${arch('family-greet', 'Church members greeting one another outside', 2)}</div>
   <div><h2 data-r>Your first Sunday</h2><dl>
-    <dt>Pick a service</dt><dd>The first runs 7:30 am to 9:30 am. The second runs 9:30 am to 11:30 am at Nkoyoyo Hall.</dd>
+    <dt>Pick a service</dt><dd>The first runs 7:30 am to 9:30 am and the second 9:30 am to 11:30 am, both at Nkoyoyo Hall.</dd>
     <dt>Bring the children</dt><dd>Children’s and Teens Church meets at the Bishop Tucker Building, 9:30 am to 11:30 am.</dd>
     <dt>Come back on Tuesday</dt><dd>Community Worship is every Tuesday and Thursday, 12:00 pm to 1:00 pm at Nkoyoyo Hall.</dd></dl>
     <div class="btns plain"><a class="btn" href="contact.html">Find us</a></div></div>
-</div></section>`);
+</div></section>
+${GIVE}`);
 
 /* ---------- Services ---------- */
 page('services', 'Services & Ministries | Thornycroft Chapel Kyaggwe'.replace('&', '&amp;'), 'Sunday services, community worship, lunch hour fellowships and the ministries of Thornycroft Chapel Kyaggwe.', `
@@ -266,14 +279,17 @@ page('sanctuary', 'The New Sanctuary | Thornycroft Chapel Kyaggwe', 'The new Tho
 </div></section>
 <section class="sec on-night"><div class="wrap fund">
   <div>${vid(VID.find(v => v.id === 'vBv9ZL0nY9g'))}</div>
-  <div><h2 data-r>Stand with us</h2><p class="lede" style="margin-top:22px">The launch called on Ugandans to join hands in support. To pray, give or ask how the work is going, call the University Chaplain.</p><div class="btns"><a class="btn gold" href="tel:+256772508937">Call 0772 508 937</a><a class="btn line" href="contact.html">All contacts</a></div></div>
+  <div><h2 data-r>Stand with us</h2><p class="lede" style="margin-top:22px">The launch called on Ugandans to join hands in support. To pray, give or ask how the work is going, write to the chaplaincy.</p><div class="btns"><a class="btn gold" href="mailto:${MAIL}?subject=The%20new%20sanctuary">Send an email</a><a class="btn line" href="about.html#give">Giving options</a></div></div>
 </div></section>
 <section style="padding-block:34px"><div class="wrap"><p class="src">Project figures are from <a href="https://standard.ucu.ac.ug/ucu-laucnches-construction-of-new-chapel/">The Standard, UCU, August 2025</a>. Construction was expected to begin after the October handover and finish within two years.</p></div></section>`);
 
 /* ---------- Contact ---------- */
-page('contact', 'Contact | Thornycroft Chapel Kyaggwe', 'Call a chaplain or find Thornycroft Chapel Kyaggwe at Uganda Christian University, Mukono.', `
-${phero('Come and say hello', 'Call a chaplain, watch from where you are, or walk in on Sunday.', 'circle-trees', 'A group in conversation under the trees on campus')}
-<section class="sec"><div class="wrap"><h2 data-r>Call a chaplain</h2>${LEADS}</div></section>
+page('contact', 'Contact | Thornycroft Chapel Kyaggwe', 'Email or find Thornycroft Chapel Kyaggwe at Uganda Christian University, Mukono.', `
+${phero('Come and say hello', 'Send us an email, watch from where you are, or walk in on Sunday.', 'circle-trees', 'A group in conversation under the trees on campus')}
+<section class="sec" id="email"><div class="wrap"><h2 data-r>Send us an email</h2>
+  <p class="lede" style="margin-top:20px">Ask a question, share a prayer request or find your ministry.</p>
+  <a class="mailbig" href="mailto:${MAIL}">${MAIL.replace('_', '_<wbr>').replace('@', '<wbr>@')}</a>
+  <div class="btns plain"><a class="btn" href="mailto:${MAIL}?subject=A%20question%20for%20the%20chapel">Ask a question</a><a class="btn line" href="mailto:${MAIL}?subject=Prayer%20request">Ask for prayer</a><a class="btn line" href="mailto:${MAIL}?subject=Joining%20a%20ministry">Join a ministry</a><button class="btn line" type="button" data-copy="${MAIL}">Copy address</button></div></div></section>
 <section class="sec on-sky"><div class="wrap">${DIRS}</div></section>
-<section class="sec"><div class="wrap ways"><div><h2>Sundays</h2><p class="lede" style="margin-top:20px">1st Service 7:30 am. 2nd Service 9:30 am at Nkoyoyo Hall. Children’s and Teens Church 9:30 am at the Bishop Tucker Building.</p></div><div><h2>Online</h2><p class="lede" style="margin-top:20px">Watch on YouTube at <a class="tlink" href="https://www.youtube.com/ThornyCroftChapel">ThornyCroft Chapel</a> and <a class="tlink" href="https://www.youtube.com/@TCKchapel">TCKchapel</a>.</p></div></div></section>`);
+<section class="sec"><div class="wrap ways"><div><h2>Sundays</h2><p class="lede" style="margin-top:20px">1st Service 7:30 am and 2nd Service 9:30 am, both at Nkoyoyo Hall. Children’s and Teens Church 9:30 am at the Bishop Tucker Building.</p></div><div><h2>Online</h2><p class="lede" style="margin-top:20px">Watch on YouTube at <a class="tlink" href="https://www.youtube.com/ThornyCroftChapel">ThornyCroft Chapel</a> and <a class="tlink" href="https://www.youtube.com/@TCKchapel">TCKchapel</a>.</p></div></div></section>`);
 console.log('ok');

@@ -12,10 +12,11 @@ Status: 29 November 2026 (Day 12). Every row points to a record.
 | 29 Nov | Add the New Sanctuary page, then freeze scope (CH5) | Leave it inside Gallery | A major chapel project with enough published facts to fill a page; build cost was small | site/sanctuary.html |
 | 29 Nov | Accept a verbal go-ahead instead of wireframes (CH4) | Stop until a design is signed | Sponsor asked for building to start; the preview is a later control | CH4; preview 30 Nov |
 | 29 Nov | Treat written consent as a launch gate (I5) | Launch on verbal consent | Children are shown; Data Protection and Privacy Act, 2019 | Risk R4 |
+| 29 Nov | Show giving details, take no payments (CH12) | Online giving; nothing | Gives visitors the chapel's own channels without payment handling, which is out of scope | About page; Giving Options card |
 | 29 Nov | Write late updates openly (I2) | Backdate; leave out | The records must be honest, and a managed delay is a result | Issue log I2 |
 
 ## Numbers to know
-- 14 days, 18 Nov to 1 Dec 2026. 10 work packages. 12 baseline risks, 14 now.
+- 14 days, 18 Nov to 1 Dec 2026. 10 work packages. 12 baseline risks, 14 now; biggest is R8 (examinations), 25.
 - Budget: cash UGX 0, in-kind UGX 576,630, contingency UGX 30,000. Spent: UGX 0.
 - SPI: 0.50 (Day 6), 0.34 (Day 10), 0.79 (Day 12).
 - 6 pages, 12 ministries, 22 videos, 66 gallery photos. Slowest page 4.6 s against 5 s.
@@ -37,12 +38,13 @@ Status: 29 November 2026 (Day 12). Every row points to a record.
 ## If the examiner proposes a scope change (for example, online giving)
 1. Check the charter: online giving is out of scope (section 6).
 2. Effect: payment provider, security, chapel bank approval; more than the days left; may cost money; new risk.
-3. Recommend: defer to a later phase. Offer now a "Give" line with a chapel phone number, if the Chaplain approves it.
+3. Recommend: defer to a later phase. The site already shows the chapel's own giving channels (CH12) and takes no payment.
 4. Sponsor decides; the lecturer is informed; log the request with the date.
 5. Be ready for the follow-up: "You accepted a sixth page. Why not this?" The sixth page was content only, cost nothing and was built in a day. Online giving adds money handling and outside approval.
 
 ## Hard questions to prepare
-- **Why was the build late?** Content was late and placeholder work was not started on Day 6. The better choice was to build with placeholders. (The personal reasons for Days 6 to 9 must be answered in your own words.)
+- **Why was the build late?** University examinations fell inside the 14 days and took the planned hours (R8, I19). Late content added to it. R8 was in the register but rated 8 and did not name the examinations. The better plan would have put the timetable in the schedule and started with placeholders.
+- **You knew the exam dates. Why was the risk rated so low?** It should have been rated High at the baseline. This is the first lesson learned. Show the timetable.
 - **Why are the updates dated 29 November?** No sent copy was found, and the records were not backdated.
 - **Your scope request excluded accounts and databases. Why an admin page?** CH1: the Chaplain required it on 19 Nov. It was in the documents sent to the lecturer. A specific approval is not on file.
 - **Did you use AI?** See the statement in the report. Know how each part works before the defence.

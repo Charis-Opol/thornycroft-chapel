@@ -26,7 +26,7 @@
   /* ---------- Weekly programme (East Africa Time, UTC+3) ----------
      day: 0 = Sunday. `last:true` = only the last one of the month. */
   const P = [
-    { day: 0, s: '07:30', e: '09:30', n: 'Sunday 1st Service', v: '' },
+    { day: 0, s: '07:30', e: '09:30', n: 'Sunday 1st Service', v: 'Nkoyoyo Hall' },
     { day: 0, s: '09:30', e: '11:30', n: 'Sunday 2nd Service', v: 'Nkoyoyo Hall' },
     { day: 0, s: '09:30', e: '11:30', n: 'Children’s & Teens Church', v: 'Bishop Tucker Building' },
     { day: 1, s: '13:00', n: 'Lunch Hour Fellowship', v: 'UCU Chapel' },
@@ -107,6 +107,16 @@
     $('ul', news).innerHTML = l.map(x => `<li><h3>${esc(x.title)}</h3>${x.text ? `<p>${esc(x.text)}</p>` : ''}${/^https:\/\//.test(x.link) ? `<a class="tlink" href="${esc(x.link)}">Find out more</a>` : ''}</li>`).join('');
     news.hidden = false;
   }).catch(() => { });
+
+  /* ---------- Copy buttons (email, giving) ---------- */
+  document.addEventListener('click', async e => {
+    const b = e.target.closest('[data-copy]');
+    if (!b) return;
+    const was = b.dataset.was || (b.dataset.was = b.textContent);
+    try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = 'Copied'; }
+    catch { b.textContent = b.dataset.copy; }
+    clearTimeout(b.t); b.t = setTimeout(() => { b.textContent = was; }, 2500);
+  });
 
   /* ---------- Videos: thumbnail first, player only when tapped ---------- */
   const nd = d => { const [y, m, a] = d.split('-'); return `${+a} ${MN[m - 1]} ${y}`; };

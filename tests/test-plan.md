@@ -8,14 +8,14 @@ Local results only. Raw files: `tests/results/`. "Due" means not yet done.
 | T2 | F3 | Service times on Home | Laptop, Chrome 158 and Edge 158, local site | Pass | 29 Nov 2026 |
 | T3 | F4, F12 | Add, edit, delete in admin; change shows on the site | Chrome, stand-in sign-in | Pass locally; live due | 29 Nov 2026 |
 | T4 | F5 | Gallery photos open (66) | Laptop, Chrome 158 and Edge 158, local site | Pass | 29 Nov 2026 |
-| T5 | F6 | Call, WhatsApp, email links | Laptop, Chrome 158 and Edge 158, local site | Fail in part: 5 call links, no WhatsApp or email (I14) | 29 Nov 2026 |
+| T5 | F6 | Email, call, WhatsApp links | Laptop, Chrome 158 and Edge 158, local site | Pass in part: email link and copy button work; call links removed (CH11), no WhatsApp | 29 Nov 2026 |
 | T6 | F7 | Map and directions | Laptop, Chrome 158 and Edge 158, local site | Pass; one pin to confirm | 29 Nov 2026 |
 | T7 | F11, F13, F14 | Videos listed, grouped, play when tapped | Chrome | Pass after D6 fix: 22 videos | 29 Nov 2026 |
 | T8 | N1 | No sideways scrolling, 360 and 1366 px | Laptop, Chrome 158 and Edge 158, local site | Pass: 0 px | 29 Nov 2026 |
 | T9 | N2 | Load under 5 s, simulated mobile, 3 runs | Chrome | Pass: 2.3 to 4.6 s median | 29 Nov 2026 |
 | T10 | N3 | Two devices, two browsers | Phone | Due |  |
 | T11 | N8 | Wrong password, no role, signed out, foreign site, stale save | Chrome, stand-in sign-in | Pass locally; live due | 29 Nov 2026 |
-| T12 | Q5 | 62 addresses, no broken links | Chrome and direct check | Pass | 29 Nov 2026 |
+| T12 | Q5 | 59 web addresses, no broken links | Chrome and direct check | Pass | 29 Nov 2026 |
 | T13 | Q7 | Alt attribute on every image | Laptop, Chrome 158 and Edge 158, local site | Pass | 29 Nov 2026 |
 | T14 | N2, N8 | Repeat T3, T9, T11, T12 on the live site |  | Due |  |
 | T15 | N3 | Testers 2 to 3 run this plan |  | Due |  |
