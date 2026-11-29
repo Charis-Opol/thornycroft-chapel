@@ -1,0 +1,51 @@
+{
+ "index": {
+  "runs_ms": [
+   4874,
+   4594,
+   3633
+  ],
+  "median_ms": 4594
+ },
+ "about": {
+  "runs_ms": [
+   2326,
+   2339,
+   2315
+  ],
+  "median_ms": 2326
+ },
+ "services": {
+  "runs_ms": [
+   2327,
+   4006,
+   3220
+  ],
+  "median_ms": 3220
+ },
+ "gallery-events": {
+  "runs_ms": [
+   3257,
+   2838,
+   3018
+  ],
+  "median_ms": 3018
+ },
+ "sanctuary": {
+  "runs_ms": [
+   3314,
+   3126,
+   2885
+  ],
+  "median_ms": 3126
+ },
+ "contact": {
+  "runs_ms": [
+   3477,
+   3496,
+   3718
+  ],
+  "median_ms": 3496
+ },
+ "_profile": "Chrome, 360 px, 150 ms latency, 1.6 Mbps down, 750 kbps up, 4x CPU slowdown, empty cache, local server"
+}

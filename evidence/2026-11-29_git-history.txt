@@ -1,0 +1,282 @@
+1986350  2026-11-29 19:15:41 +0300  Add chapel admin, Netlify hosting and updated photos
+
+ .github/workflows/fetch-sermons.yml             |   26 -
+ .gitignore                                      |    2 +
+ docs/update-guide.md                            |   26 +-
+ netlify.toml                                    |   29 +
+ netlify/functions/content.mjs                   |   39 +
+ netlify/functions/sermons.mjs                   |   15 +
+ netlify/lib/content.mjs                         |   46 +
+ netlify/lib/sermons.mjs                         |   69 ++
+ package-lock.json                               | 1287 +++++++++++++++++++++++
+ package.json                                    |   16 +
+ site/about.html                                 |    6 +-
+ site/admin/admin.css                            |   36 +
+ site/admin/config.yml                           |    2 -
+ site/admin/index.html                           |   17 +-
+ site/assets/css/styles.css                      |   34 +-
+ site/assets/img/gallery/camp-arrive-s.webp      |  Bin 0 -> 68314 bytes
+ site/assets/img/gallery/camp-arrive.webp        |  Bin 0 -> 191630 bytes
+ site/assets/img/gallery/camp-hall-s.webp        |  Bin 0 -> 63798 bytes
+ site/assets/img/gallery/camp-hall.webp          |  Bin 0 -> 152516 bytes
+ site/assets/img/gallery/camp-listen-s.webp      |  Bin 0 -> 55558 bytes
+ site/assets/img/gallery/camp-listen.webp        |  Bin 0 -> 145046 bytes
+ site/assets/img/gallery/camp-notes-s.webp       |  Bin 0 -> 88690 bytes
+ site/assets/img/gallery/camp-notes.webp         |  Bin 0 -> 275052 bytes
+ site/assets/img/gallery/children-chairs-s.webp  |  Bin 0 -> 106670 bytes
+ site/assets/img/gallery/children-chairs.webp    |  Bin 0 -> 347198 bytes
+ site/assets/img/gallery/children-read-s.webp    |  Bin 0 -> 102266 bytes
+ site/assets/img/gallery/children-read.webp      |  Bin 0 -> 344116 bytes
+ site/assets/img/gallery/children-slide-s.webp   |  Bin 0 -> 61908 bytes
+ site/assets/img/gallery/children-slide.webp     |  Bin 0 -> 167322 bytes
+ site/assets/img/gallery/family-greet-s.webp     |  Bin 0 -> 73260 bytes
+ site/assets/img/gallery/family-greet.webp       |  Bin 0 -> 210908 bytes
+ site/assets/img/gallery/family-hall-s.webp      |  Bin 0 -> 79146 bytes
+ site/assets/img/gallery/family-hall.webp        |  Bin 0 -> 214332 bytes
+ site/assets/img/gallery/family-lawn-s.webp      |  Bin 0 -> 88816 bytes
+ site/assets/img/gallery/family-lawn.webp        |  Bin 0 -> 268384 bytes
+ site/assets/img/gallery/fathers-man-talk-s.webp |  Bin 0 -> 57642 bytes
+ site/assets/img/gallery/fathers-man-talk.webp   |  Bin 0 -> 83690 bytes
+ site/assets/img/gallery/mission-team-s.webp     |  Bin 0 -> 64208 bytes
+ site/assets/img/gallery/mission-team.webp       |  Bin 0 -> 108622 bytes
+ site/assets/img/gallery/prayer-hands-s.webp     |  Bin 0 -> 41302 bytes
+ site/assets/img/gallery/prayer-hands.webp       |  Bin 0 -> 98354 bytes
+ site/assets/img/gallery/teens-circle-s.webp     |  Bin 0 -> 73078 bytes
+ site/assets/img/gallery/teens-circle.webp       |  Bin 0 -> 219366 bytes
+ site/assets/img/gallery/youth-smiles-s.webp     |  Bin 50616 -> 67120 bytes
+ site/assets/img/gallery/youth-smiles.webp       |  Bin 101862 -> 137482 bytes
+ site/assets/img/hero/colour.webp                |  Bin 0 -> 93406 bytes
+ site/assets/img/hero/drums.webp                 |  Bin 0 -> 74536 bytes
+ site/assets/img/hero/family.webp                |  Bin 0 -> 171804 bytes
+ site/assets/img/hero/friends.webp               |  Bin 0 -> 113140 bytes
+ site/assets/img/hero/mu.webp                    |  Bin 0 -> 227418 bytes
+ site/assets/img/hero/prayer.webp                |  Bin 0 -> 83180 bytes
+ site/assets/js/main.js                          |   24 +-
+ site/contact.html                               |    9 +-
+ site/gallery-events.html                        |    4 +-
+ site/index.html                                 |   32 +-
+ site/sanctuary.html                             |    2 +-
+ site/services.html                              |   12 +-
+ tests/content.test.mjs                          |   50 +
+ tools/admin.src.js                              |  145 +++
+ tools/build-pages.mjs                           |   65 +-
+ tools/fetch-sermons.mjs                         |   92 +-
+ 61 files changed, 1889 insertions(+), 196 deletions(-)
+782b05d  2026-11-29 17:38:01 +0300  Initial design
+
+ .github/workflows/fetch-sermons.yml            |  26 ++
+ README.md                                      |   3 +-
+ docs/update-guide.md                           |  12 +
+ site/about.html                                |  75 +++-
+ site/assets/css/styles.css                     | 468 ++++++++++++++++++++++++-
+ site/assets/fonts/AlegreyaSans-400.woff2       | Bin 0 -> 23708 bytes
+ site/assets/fonts/AlegreyaSans-400i.woff2      | Bin 0 -> 24380 bytes
+ site/assets/fonts/AlegreyaSans-500.woff2       | Bin 0 -> 23928 bytes
+ site/assets/fonts/AlegreyaSans-700.woff2       | Bin 0 -> 23976 bytes
+ site/assets/fonts/Rokkitt-300_800.woff2        | Bin 0 -> 29176 bytes
+ site/assets/img/gallery/.gitkeep               |   0
+ site/assets/img/gallery/alpha-crowd-s.webp     | Bin 0 -> 36132 bytes
+ site/assets/img/gallery/alpha-crowd.webp       | Bin 0 -> 96464 bytes
+ site/assets/img/gallery/alpha-dance-s.webp     | Bin 0 -> 19376 bytes
+ site/assets/img/gallery/alpha-dance.webp       | Bin 0 -> 49496 bytes
+ site/assets/img/gallery/alpha-family-s.webp    | Bin 0 -> 65148 bytes
+ site/assets/img/gallery/alpha-family.webp      | Bin 0 -> 148430 bytes
+ site/assets/img/gallery/alpha-friends-s.webp   | Bin 0 -> 35278 bytes
+ site/assets/img/gallery/alpha-friends.webp     | Bin 0 -> 100048 bytes
+ site/assets/img/gallery/alpha-group-s.webp     | Bin 0 -> 23844 bytes
+ site/assets/img/gallery/alpha-group.webp       | Bin 0 -> 63088 bytes
+ site/assets/img/gallery/alpha-host-s.webp      | Bin 0 -> 12972 bytes
+ site/assets/img/gallery/alpha-host.webp        | Bin 0 -> 32550 bytes
+ site/assets/img/gallery/alpha-laugh-s.webp     | Bin 0 -> 30506 bytes
+ site/assets/img/gallery/alpha-laugh.webp       | Bin 0 -> 81620 bytes
+ site/assets/img/gallery/alpha-lead-s.webp      | Bin 0 -> 14264 bytes
+ site/assets/img/gallery/alpha-lead.webp        | Bin 0 -> 36586 bytes
+ site/assets/img/gallery/alpha-read-s.webp      | Bin 0 -> 22918 bytes
+ site/assets/img/gallery/alpha-read.webp        | Bin 0 -> 61098 bytes
+ site/assets/img/gallery/alpha-smile-s.webp     | Bin 0 -> 27128 bytes
+ site/assets/img/gallery/alpha-smile.webp       | Bin 0 -> 75402 bytes
+ site/assets/img/gallery/alpha-talk-s.webp      | Bin 0 -> 21992 bytes
+ site/assets/img/gallery/alpha-talk.webp        | Bin 0 -> 64092 bytes
+ site/assets/img/gallery/chapel-interior-s.webp | Bin 0 -> 27182 bytes
+ site/assets/img/gallery/chapel-interior.webp   | Bin 0 -> 66780 bytes
+ site/assets/img/gallery/chapel-prayer-s.webp   | Bin 0 -> 50172 bytes
+ site/assets/img/gallery/chapel-prayer.webp     | Bin 0 -> 131326 bytes
+ site/assets/img/gallery/children-cake-s.webp   | Bin 0 -> 42548 bytes
+ site/assets/img/gallery/children-cake.webp     | Bin 0 -> 82024 bytes
+ site/assets/img/gallery/children-circle-s.webp | Bin 0 -> 74410 bytes
+ site/assets/img/gallery/children-circle.webp   | Bin 0 -> 164462 bytes
+ site/assets/img/gallery/children-colour-s.webp | Bin 0 -> 50564 bytes
+ site/assets/img/gallery/children-colour.webp   | Bin 0 -> 94700 bytes
+ site/assets/img/gallery/children-group-s.webp  | Bin 0 -> 39322 bytes
+ site/assets/img/gallery/children-group.webp    | Bin 0 -> 87912 bytes
+ site/assets/img/gallery/children-lawn-s.webp   | Bin 0 -> 74600 bytes
+ site/assets/img/gallery/children-lawn.webp     | Bin 0 -> 154782 bytes
+ site/assets/img/gallery/children-mat-s.webp    | Bin 0 -> 48844 bytes
+ site/assets/img/gallery/children-mat.webp      | Bin 0 -> 113622 bytes
+ site/assets/img/gallery/children-palms-s.webp  | Bin 0 -> 80694 bytes
+ site/assets/img/gallery/children-palms.webp    | Bin 0 -> 167768 bytes
+ site/assets/img/gallery/children-story-s.webp  | Bin 0 -> 44946 bytes
+ site/assets/img/gallery/children-story.webp    | Bin 0 -> 78852 bytes
+ site/assets/img/gallery/children-teach-s.webp  | Bin 0 -> 76954 bytes
+ site/assets/img/gallery/children-teach.webp    | Bin 0 -> 165938 bytes
+ site/assets/img/gallery/children-wave-s.webp   | Bin 0 -> 48306 bytes
+ site/assets/img/gallery/children-wave.webp     | Bin 0 -> 95576 bytes
+ site/assets/img/gallery/choir-drumkit-s.webp   | Bin 0 -> 23378 bytes
+ site/assets/img/gallery/choir-drumkit.webp     | Bin 0 -> 64112 bytes
+ site/assets/img/gallery/choir-drums-s.webp     | Bin 0 -> 34590 bytes
+ site/assets/img/gallery/choir-drums.webp       | Bin 0 -> 92046 bytes
+ site/assets/img/gallery/choir-friends-s.webp   | Bin 0 -> 31064 bytes
+ site/assets/img/gallery/choir-friends.webp     | Bin 0 -> 63400 bytes
+ site/assets/img/gallery/choir-joy-s.webp       | Bin 0 -> 47002 bytes
+ site/assets/img/gallery/choir-joy.webp         | Bin 0 -> 92024 bytes
+ site/assets/img/gallery/choir-keys-s.webp      | Bin 0 -> 21600 bytes
+ site/assets/img/gallery/choir-keys.webp        | Bin 0 -> 47964 bytes
+ site/assets/img/gallery/choir-men-s.webp       | Bin 0 -> 50060 bytes
+ site/assets/img/gallery/choir-men.webp         | Bin 0 -> 110482 bytes
+ site/assets/img/gallery/choir-robes-s.webp     | Bin 0 -> 37764 bytes
+ site/assets/img/gallery/choir-robes.webp       | Bin 0 -> 113198 bytes
+ site/assets/img/gallery/choir-stage-2-s.webp   | Bin 0 -> 33574 bytes
+ site/assets/img/gallery/choir-stage-2.webp     | Bin 0 -> 68188 bytes
+ site/assets/img/gallery/choir-stage-s.webp     | Bin 0 -> 34866 bytes
+ site/assets/img/gallery/choir-stage.webp       | Bin 0 -> 74990 bytes
+ site/assets/img/gallery/choir-tshirts-s.webp   | Bin 0 -> 61198 bytes
+ site/assets/img/gallery/choir-tshirts.webp     | Bin 0 -> 98974 bytes
+ site/assets/img/gallery/circle-group-s.webp    | Bin 0 -> 52808 bytes
+ site/assets/img/gallery/circle-group.webp      | Bin 0 -> 141520 bytes
+ site/assets/img/gallery/circle-lawn-s.webp     | Bin 0 -> 66046 bytes
+ site/assets/img/gallery/circle-lawn.webp       | Bin 0 -> 200810 bytes
+ site/assets/img/gallery/circle-slope-s.webp    | Bin 0 -> 55510 bytes
+ site/assets/img/gallery/circle-slope.webp      | Bin 0 -> 159546 bytes
+ site/assets/img/gallery/circle-trees-s.webp    | Bin 0 -> 73514 bytes
+ site/assets/img/gallery/circle-trees.webp      | Bin 0 -> 214696 bytes
+ site/assets/img/gallery/disc-group-2-s.webp    | Bin 0 -> 80802 bytes
+ site/assets/img/gallery/disc-group-2.webp      | Bin 0 -> 213198 bytes
+ site/assets/img/gallery/disc-group-s.webp      | Bin 0 -> 80594 bytes
+ site/assets/img/gallery/disc-group.webp        | Bin 0 -> 214584 bytes
+ site/assets/img/gallery/disc-read-s.webp       | Bin 0 -> 42230 bytes
+ site/assets/img/gallery/disc-read.webp         | Bin 0 -> 97178 bytes
+ site/assets/img/gallery/disc-study-s.webp      | Bin 0 -> 41030 bytes
+ site/assets/img/gallery/disc-study.webp        | Bin 0 -> 80840 bytes
+ site/assets/img/gallery/disc-table-s.webp      | Bin 0 -> 41316 bytes
+ site/assets/img/gallery/disc-table.webp        | Bin 0 -> 84490 bytes
+ site/assets/img/gallery/fathers-notes-s.webp   | Bin 0 -> 28480 bytes
+ site/assets/img/gallery/fathers-notes.webp     | Bin 0 -> 72216 bytes
+ site/assets/img/gallery/fathers-talk-s.webp    | Bin 0 -> 29318 bytes
+ site/assets/img/gallery/fathers-talk.webp      | Bin 0 -> 81040 bytes
+ site/assets/img/gallery/fathers-tent-s.webp    | Bin 0 -> 23146 bytes
+ site/assets/img/gallery/fathers-tent.webp      | Bin 0 -> 60216 bytes
+ site/assets/img/gallery/marrieds-cake-s.webp   | Bin 0 -> 30650 bytes
+ site/assets/img/gallery/marrieds-cake.webp     | Bin 0 -> 95762 bytes
+ site/assets/img/gallery/marrieds-clap-s.webp   | Bin 0 -> 35996 bytes
+ site/assets/img/gallery/marrieds-clap.webp     | Bin 0 -> 114360 bytes
+ site/assets/img/gallery/marrieds-group-s.webp  | Bin 0 -> 36300 bytes
+ site/assets/img/gallery/marrieds-group.webp    | Bin 0 -> 110908 bytes
+ site/assets/img/gallery/marrieds-talk-s.webp   | Bin 0 -> 28058 bytes
+ site/assets/img/gallery/marrieds-talk.webp     | Bin 0 -> 81586 bytes
+ site/assets/img/gallery/mu-book-s.webp         | Bin 0 -> 31816 bytes
+ site/assets/img/gallery/mu-book.webp           | Bin 0 -> 80842 bytes
+ site/assets/img/gallery/mu-line-s.webp         | Bin 0 -> 36234 bytes
+ site/assets/img/gallery/mu-line.webp           | Bin 0 -> 97806 bytes
+ site/assets/img/gallery/mu-stage-s.webp        | Bin 0 -> 35110 bytes
+ site/assets/img/gallery/mu-stage.webp          | Bin 0 -> 106946 bytes
+ site/assets/img/gallery/mu-steps-s.webp        | Bin 0 -> 64416 bytes
+ site/assets/img/gallery/mu-steps.webp          | Bin 0 -> 214666 bytes
+ site/assets/img/gallery/prayer-pulpit-s.webp   | Bin 0 -> 17136 bytes
+ site/assets/img/gallery/prayer-pulpit.webp     | Bin 0 -> 44692 bytes
+ site/assets/img/gallery/prayer-quiet-s.webp    | Bin 0 -> 12302 bytes
+ site/assets/img/gallery/prayer-quiet.webp      | Bin 0 -> 31330 bytes
+ site/assets/img/gallery/prayer-raise-s.webp    | Bin 0 -> 29970 bytes
+ site/assets/img/gallery/prayer-raise.webp      | Bin 0 -> 74114 bytes
+ site/assets/img/gallery/prayer-word-s.webp     | Bin 0 -> 15184 bytes
+ site/assets/img/gallery/prayer-word.webp       | Bin 0 -> 41394 bytes
+ site/assets/img/gallery/teens-chapel-s.webp    | Bin 0 -> 48442 bytes
+ site/assets/img/gallery/teens-chapel.webp      | Bin 0 -> 91836 bytes
+ site/assets/img/gallery/teens-friends-s.webp   | Bin 0 -> 88314 bytes
+ site/assets/img/gallery/teens-friends.webp     | Bin 0 -> 143668 bytes
+ site/assets/img/gallery/teens-lawn-s.webp      | Bin 0 -> 71366 bytes
+ site/assets/img/gallery/teens-lawn.webp        | Bin 0 -> 154438 bytes
+ site/assets/img/gallery/youth-bible-s.webp     | Bin 0 -> 44526 bytes
+ site/assets/img/gallery/youth-bible.webp       | Bin 0 -> 85280 bytes
+ site/assets/img/gallery/youth-certs-s.webp     | Bin 0 -> 71800 bytes
+ site/assets/img/gallery/youth-certs.webp       | Bin 0 -> 147012 bytes
+ site/assets/img/gallery/youth-circle-s.webp    | Bin 0 -> 95504 bytes
+ site/assets/img/gallery/youth-circle.webp      | Bin 0 -> 235930 bytes
+ site/assets/img/gallery/youth-listen-s.webp    | Bin 0 -> 36582 bytes
+ site/assets/img/gallery/youth-listen.webp      | Bin 0 -> 68714 bytes
+ site/assets/img/gallery/youth-night-s.webp     | Bin 0 -> 47164 bytes
+ site/assets/img/gallery/youth-night.webp       | Bin 0 -> 94612 bytes
+ site/assets/img/gallery/youth-read-s.webp      | Bin 0 -> 87848 bytes
+ site/assets/img/gallery/youth-read.webp        | Bin 0 -> 131012 bytes
+ site/assets/img/gallery/youth-seats-s.webp     | Bin 0 -> 75972 bytes
+ site/assets/img/gallery/youth-seats.webp       | Bin 0 -> 112426 bytes
+ site/assets/img/gallery/youth-smiles-s.webp    | Bin 0 -> 50616 bytes
+ site/assets/img/gallery/youth-smiles.webp      | Bin 0 -> 101862 bytes
+ site/assets/img/logos/.gitkeep                 |   0
+ site/assets/img/logos/favicon.png              | Bin 0 -> 11871 bytes
+ site/assets/img/logos/tck.png                  | Bin 0 -> 15710 bytes
+ site/assets/img/logos/ucu.png                  | Bin 0 -> 109553 bytes
+ site/assets/img/sanctuary/.gitkeep             |   0
+ site/assets/img/sanctuary/design-s.webp        | Bin 0 -> 33944 bytes
+ site/assets/img/sanctuary/design.webp          | Bin 0 -> 81696 bytes
+ site/assets/img/social.jpg                     | Bin 0 -> 115752 bytes
+ site/assets/js/main.js                         | 319 ++++++++++++++++-
+ site/assets/video/alpha-reel.mp4               | Bin 0 -> 377660 bytes
+ site/assets/video/alpha-reel.webp              | Bin 0 -> 23402 bytes
+ site/assets/video/choir-praise.mp4             | Bin 0 -> 623728 bytes
+ site/assets/video/choir-praise.webp            | Bin 0 -> 34540 bytes
+ site/assets/video/youth-lawn.mp4               | Bin 0 -> 790446 bytes
+ site/assets/video/youth-lawn.webp              | Bin 0 -> 46606 bytes
+ site/contact.html                              |  67 +++-
+ site/data/videos.json                          |  27 +-
+ site/gallery-events.html                       |  62 +++-
+ site/index.html                                | 126 ++++++-
+ site/sanctuary.html                            |  89 +++++
+ site/services.html                             |  73 +++-
+ tools/build-pages.mjs                          | 274 +++++++++++++++
+ tools/fetch-sermons.mjs                        |  85 +++++
+ 170 files changed, 1657 insertions(+), 49 deletions(-)
+686a7d4  2026-11-27 17:49:54 +0300  Set up project repo structure and planning baseline
+
+ .gitignore                                          |   5 +++++
+ README.md                                           |  20 ++++++++++++++++++++
+ design/style-guide.md                               |  10 ++++++++++
+ design/wireframes/.gitkeep                          |   0
+ docs/update-guide.md                                |   3 +++
+ evidence/2026-11-19_requirements-session/.gitkeep   |   0
+ evidence/2026-11-21_checklist-sent/.gitkeep         |   0
+ evidence/2026-11-27_progress-update-2/.gitkeep      |   0
+ ...HARIS_ThornyCroft_Build_Plan_and_Asset_List.docx | Bin 0 -> 17485 bytes
+ .../OPOL_CHARIS_ThornyCroft_Communication_Plan.docx | Bin 0 -> 21612 bytes
+ .../OPOL_CHARIS_ThornyCroft_Project_Charter.docx    | Bin 0 -> 29259 bytes
+ ...nyCroft_Requirements_and_Content_Collection.docx | Bin 0 -> 25206 bytes
+ .../OPOL_CHARIS_ThornyCroft_Risk_Register.docx      | Bin 0 -> 21676 bytes
+ ...POL_CHARIS_ThornyCroft_Stakeholder_Register.docx | Bin 0 -> 22354 bytes
+ pm/01-planning/OPOL_CHARIS_ThornyCroft_WBS.docx     | Bin 0 -> 22811 bytes
+ pm/01-planning/ThornyCroft_Budget.xlsx              | Bin 0 -> 7332 bytes
+ pm/01-planning/ThornyCroft_Schedule_Gantt.xlsx      | Bin 0 -> 21132 bytes
+ pm/02-execution/.gitkeep                            |   0
+ pm/03-closure/.gitkeep                              |   0
+ pm/04-defence/key-decisions-cheatsheet.md           |   4 ++++
+ ...AGEMENT-EXAMS(HALF-PRACTICAL(40 marks)).docx.pdf | Bin 0 -> 344461 bytes
+ report/.gitkeep                                     |   0
+ site/about.html                                     |  19 +++++++++++++++++++
+ site/admin/config.yml                               |   2 ++
+ site/admin/index.html                               |  11 +++++++++++
+ site/assets/css/styles.css                          |   1 +
+ site/assets/img/gallery/.gitkeep                    |   0
+ site/assets/img/leadership/.gitkeep                 |   0
+ site/assets/img/logos/.gitkeep                      |   0
+ site/assets/img/ministries/.gitkeep                 |   0
+ site/assets/img/sanctuary/.gitkeep                  |   0
+ site/assets/js/main.js                              |   1 +
+ site/contact.html                                   |  19 +++++++++++++++++++
+ site/content/.gitkeep                               |   0
+ site/data/announcements.json                        |   1 +
+ site/data/events.json                               |   1 +
+ site/data/videos.json                               |   1 +
+ site/gallery-events.html                            |  19 +++++++++++++++++++
+ site/index.html                                     |  19 +++++++++++++++++++
+ site/services.html                                  |  19 +++++++++++++++++++
+ tests/results/.gitkeep                              |   0
+ tests/test-plan.md                                  |   5 +++++
+ 42 files changed, 160 insertions(+)

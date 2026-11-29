@@ -1,4 +1,48 @@
 # Key Decisions Cheat Sheet
 
+Status: 29 November 2026 (Day 12). Every row points to a record.
+
 | Date | Decision | Options considered | Reason | Evidence |
 | --- | --- | --- | --- | --- |
+| 17 Nov | Chapel website as the project | Other small projects | Real client, bounded, free tools | Scope request 13 Nov; lecturer reply 17 Nov |
+| 19 Nov | Accept a dynamic site with videos (CH1) | Keep five fixed pages; add a full member system | Chaplain needs to change events without code; a full system would not fit 14 days | Requirements v1.2, section 2 |
+| 27 Nov | Compress the build, hold 1 Dec (CH3) | Move the end date; cut pages | The window is fixed, and the risk response is to cut scope first | Build Plan section 3 |
+| 29 Nov | Publish only what arrived; take videos from YouTube (CH8) | Wait for clips; use low-quality clips | Waiting would break 30 Nov; weak clips lowered quality and were removed | Commits 782b05d, 1986350 |
+| 29 Nov | Netlify Identity and Blobs (CH7) | Git-based editor; one editable file; paid host | Git Gateway deprecated; 15 credits a deploy; editors need no GitHub account; UGX 0 | netlify.toml; issue I6 |
+| 29 Nov | Add the New Sanctuary page, then freeze scope (CH5) | Leave it inside Gallery | A major chapel project with enough published facts to fill a page; build cost was small | site/sanctuary.html |
+| 29 Nov | Accept a verbal go-ahead instead of wireframes (CH4) | Stop until a design is signed | Sponsor asked for building to start; the preview is a later control | CH4; preview 30 Nov |
+| 29 Nov | Treat written consent as a launch gate (I5) | Launch on verbal consent | Children are shown; Data Protection and Privacy Act, 2019 | Risk R4 |
+| 29 Nov | Write late updates openly (I2) | Backdate; leave out | The records must be honest, and a managed delay is a result | Issue log I2 |
+
+## Numbers to know
+- 14 days, 18 Nov to 1 Dec 2026. 10 work packages. 12 baseline risks, 14 now.
+- Budget: cash UGX 0, in-kind UGX 576,630, contingency UGX 30,000. Spent: UGX 0.
+- SPI: 0.50 (Day 6), 0.34 (Day 10), 0.79 (Day 12).
+- 6 pages, 12 ministries, 22 videos, 66 gallery photos. Slowest page 4.6 s against 5 s.
+
+## If the examiner proposes a delay (for example, the Chaplain is away three days)
+1. State the effect: preview (30 Nov) and acceptance (1 Dec) are on the driving path, with no float. Three days would break Day 14.
+2. Act the same day: ask for a delegate, offer a 15-minute phone preview, tell the lecturer (R5).
+3. Protect the end date: ask for approval of Home, Services and Contact first; hide pages that are not approved.
+4. If no one can approve: submit on 1 Dec with the request, its date and the outcome recorded. Acceptance is marked not received. It is never assumed.
+5. Log it as an issue, update risk R5 and the Actuals sheet.
+
+## If the examiner proposes a cost increase (for example, UGX 100,000)
+1. Cash ceiling is UGX 0, and the UGX 30,000 reserve is only for mobile data (R2). UGX 100,000 is above any authority the project manager holds.
+2. Look for a free choice first: free subdomain in place of a domain, a second free host (R9), fewer publishes.
+3. If it is unavoidable: raise a change request to the sponsor with the options and effects. Do not spend before approval.
+4. If it is refused: reduce scope (remove the automatic video feed or admin page, keep the pages).
+5. Record the decision in the change log and the payments statement.
+
+## If the examiner proposes a scope change (for example, online giving)
+1. Check the charter: online giving is out of scope (section 6).
+2. Effect: payment provider, security, chapel bank approval; more than the days left; may cost money; new risk.
+3. Recommend: defer to a later phase. Offer now a "Give" line with a chapel phone number, if the Chaplain approves it.
+4. Sponsor decides; the lecturer is informed; log the request with the date.
+5. Be ready for the follow-up: "You accepted a sixth page. Why not this?" The sixth page was content only, cost nothing and was built in a day. Online giving adds money handling and outside approval.
+
+## Hard questions to prepare
+- **Why was the build late?** Content was late and placeholder work was not started on Day 6. The better choice was to build with placeholders. (The personal reasons for Days 6 to 9 must be answered in your own words.)
+- **Why are the updates dated 29 November?** No sent copy was found, and the records were not backdated.
+- **Your scope request excluded accounts and databases. Why an admin page?** CH1: the Chaplain required it on 19 Nov. It was in the documents sent to the lecturer. A specific approval is not on file.
+- **Did you use AI?** See the statement in the report. Know how each part works before the defence.

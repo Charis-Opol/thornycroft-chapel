@@ -55,6 +55,14 @@ export function merge(current, found, hidden = []) {
     .filter((v, i) => i < MAX || !/^(Sunday messages|Community Worship)$/.test(v.category));   // special videos never age out
 }
 
+/* YouTube answers 401 or 403 when the owner has turned off playing on other websites. */
+async function canEmbed(id) {
+  try {
+    const r = await fetch('https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D' + id, { signal: AbortSignal.timeout(8000) });
+    return r.status !== 401 && r.status !== 403;
+  } catch { return true; }                                     // no answer: keep the video
+}
+
 export async function readFeeds() {
   const found = []; let failed = 0;
   await Promise.all(CHANNELS.map(async c => {
@@ -65,5 +73,6 @@ export async function readFeeds() {
     } catch (e) { failed++; console.warn(`Skipped ${c}: ${e.message}`); }
   }));
   if (failed === CHANNELS.length) throw Error('No feed could be read.');
-  return found;
+  const open = await Promise.all(found.map(v => canEmbed(v.id)));
+  return found.filter((_, i) => open[i]);
 }

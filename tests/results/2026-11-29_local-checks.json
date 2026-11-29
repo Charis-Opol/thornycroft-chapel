@@ -1,0 +1,472 @@
+{
+ "pages": {
+  "chrome 360 index": {
+   "load_ms": 5091,
+   "kb": 595,
+   "sideways_px": 0,
+   "images": 76,
+   "no_alt_attr": 0,
+   "errors": []
+  },
+  "chrome 360 about": {
+   "load_ms": 2338,
+   "kb": 384,
+   "sideways_px": 0,
+   "images": 11,
+   "no_alt_attr": 0,
+   "errors": []
+  },
+  "chrome 360 services": {
+   "load_ms": 2444,
+   "kb": 363,
+   "sideways_px": 0,
+   "images": 24,
+   "no_alt_attr": 0,
+   "errors": []
+  },
+  "chrome 360 gallery-events": {
+   "load_ms": 2837,
+   "kb": 371,
+   "sideways_px": 0,
+   "images": 94,
+   "no_alt_attr": 0,
+   "errors": []
+  },
+  "chrome 360 sanctuary": {
+   "load_ms": 3053,
+   "kb": 389,
+   "sideways_px": 0,
+   "images": 6,
+   "no_alt_attr": 0,
+   "errors": []
+  },
+  "chrome 360 contact": {
+   "load_ms": 2845,
+   "kb": 485,
+   "sideways_px": 0,
+   "images": 5,
+   "no_alt_attr": 0,
+   "errors": []
+  },
+  "chrome 1366 index": {
+   "load_ms": 2194,
+   "kb": 607,
+   "sideways_px": 0,
+   "images": 76,
+   "no_alt_attr": 0,
+   "errors": []
+  },
+  "chrome 1366 about": {
+   "load_ms": 175,
+   "kb": 408,
+   "sideways_px": 0,
+   "images": 11,
+   "no_alt_attr": 0,
+   "errors": []
+  },
+  "chrome 1366 services": {
+   "load_ms": 193,
+   "kb": 602,
+   "sideways_px": 0,
+   "images": 24,
+   "no_alt_attr": 0,
+   "errors": []
+  },
+  "chrome 1366 gallery-events": {
+   "load_ms": 180,
+   "kb": 371,
+   "sideways_px": 0,
+   "images": 94,
+   "no_alt_attr": 0,
+   "errors": []
+  },
+  "chrome 1366 sanctuary": {
+   "load_ms": 238,
+   "kb": 355,
+   "sideways_px": 0,
+   "images": 6,
+   "no_alt_attr": 0,
+   "errors": []
+  },
+  "chrome 1366 contact": {
+   "load_ms": 2060,
+   "kb": 497,
+   "sideways_px": 0,
+   "images": 5,
+   "no_alt_attr": 0,
+   "errors": []
+  },
+  "msedge 360 index": {
+   "load_ms": 404,
+   "kb": 560,
+   "sideways_px": 0,
+   "images": 76,
+   "no_alt_attr": 0,
+   "errors": []
+  },
+  "msedge 360 about": {
+   "load_ms": 134,
+   "kb": 384,
+   "sideways_px": 0,
+   "images": 11,
+   "no_alt_attr": 0,
+   "errors": []
+  },
+  "msedge 360 services": {
+   "load_ms": 174,
+   "kb": 374,
+   "sideways_px": 0,
+   "images": 24,
+   "no_alt_attr": 0,
+   "errors": []
+  },
+  "msedge 360 gallery-events": {
+   "load_ms": 156,
+   "kb": 369,
+   "sideways_px": 0,
+   "images": 94,
+   "no_alt_attr": 0,
+   "errors": []
+  },
+  "msedge 360 sanctuary": {
+   "load_ms": 264,
+   "kb": 389,
+   "sideways_px": 0,
+   "images": 6,
+   "no_alt_attr": 0,
+   "errors": []
+  },
+  "msedge 360 contact": {
+   "load_ms": 2071,
+   "kb": 485,
+   "sideways_px": 0,
+   "images": 5,
+   "no_alt_attr": 0,
+   "errors": []
+  },
+  "msedge 1366 index": {
+   "load_ms": 2116,
+   "kb": 595,
+   "sideways_px": 0,
+   "images": 76,
+   "no_alt_attr": 0,
+   "errors": []
+  },
+  "msedge 1366 about": {
+   "load_ms": 187,
+   "kb": 420,
+   "sideways_px": 0,
+   "images": 11,
+   "no_alt_attr": 0,
+   "errors": []
+  },
+  "msedge 1366 services": {
+   "load_ms": 155,
+   "kb": 602,
+   "sideways_px": 0,
+   "images": 24,
+   "no_alt_attr": 0,
+   "errors": []
+  },
+  "msedge 1366 gallery-events": {
+   "load_ms": 168,
+   "kb": 381,
+   "sideways_px": 0,
+   "images": 94,
+   "no_alt_attr": 0,
+   "errors": []
+  },
+  "msedge 1366 sanctuary": {
+   "load_ms": 202,
+   "kb": 355,
+   "sideways_px": 0,
+   "images": 6,
+   "no_alt_attr": 0,
+   "errors": []
+  },
+  "msedge 1366 contact": {
+   "load_ms": 2096,
+   "kb": 485,
+   "sideways_px": 0,
+   "images": 5,
+   "no_alt_attr": 0,
+   "errors": []
+  }
+ },
+ "links": {
+  "index": [
+   "http://127.0.0.1:3200/index.html#main",
+   "http://127.0.0.1:3200/index.html",
+   "http://127.0.0.1:3200/about.html",
+   "http://127.0.0.1:3200/services.html",
+   "http://127.0.0.1:3200/gallery-events.html",
+   "http://127.0.0.1:3200/sanctuary.html",
+   "http://127.0.0.1:3200/contact.html",
+   "https://www.youtube.com/@tckstream/live",
+   "http://127.0.0.1:3200/index.html#week",
+   "http://127.0.0.1:3200/gallery-events.html#watch",
+   "https://www.google.com/maps/dir/?api=1&destination=0.3570461,32.7413011",
+   "https://www.google.com/maps/dir/?api=1&destination=Bishop+Tucker+Building+Uganda+Christian+University+Mukono",
+   "https://www.google.com/maps/dir/?api=1&destination=Uganda+Christian+University+Mukono",
+   "http://127.0.0.1:3200/services.html#children",
+   "http://127.0.0.1:3200/services.html#choir",
+   "http://127.0.0.1:3200/services.html#wardens",
+   "http://127.0.0.1:3200/services.html#cell",
+   "http://127.0.0.1:3200/services.html#alpha",
+   "http://127.0.0.1:3200/services.html#discipleship",
+   "http://127.0.0.1:3200/services.html#missions",
+   "http://127.0.0.1:3200/services.html#regional",
+   "http://127.0.0.1:3200/services.html#youth",
+   "http://127.0.0.1:3200/services.html#mothers",
+   "http://127.0.0.1:3200/services.html#fathers",
+   "http://127.0.0.1:3200/services.html#camps",
+   "https://www.youtube.com/watch?v=nrznpGDd5Hg",
+   "https://www.youtube.com/watch?v=Wjq4t9uQb1Q",
+   "https://www.youtube.com/watch?v=BtqTXrj0EZo",
+   "https://www.youtube.com/watch?v=L3YE-NH6C9M",
+   "https://www.youtube.com/watch?v=zOiazoSSpTE",
+   "http://127.0.0.1:3200/contact.html#directions",
+   "https://www.youtube.com/ThornyCroftChapel",
+   "https://www.youtube.com/@TCKchapel"
+  ],
+  "about": [
+   "http://127.0.0.1:3200/about.html#main",
+   "http://127.0.0.1:3200/index.html",
+   "http://127.0.0.1:3200/about.html",
+   "http://127.0.0.1:3200/services.html",
+   "http://127.0.0.1:3200/gallery-events.html",
+   "http://127.0.0.1:3200/sanctuary.html",
+   "http://127.0.0.1:3200/contact.html",
+   "https://www.youtube.com/@tckstream/live",
+   "tel:(hidden)",
+   "tel:(hidden)",
+   "tel:(hidden)",
+   "tel:(hidden)",
+   "tel:(hidden)",
+   "http://127.0.0.1:3200/contact.html#directions",
+   "https://www.youtube.com/ThornyCroftChapel",
+   "https://www.youtube.com/@TCKchapel"
+  ],
+  "services": [
+   "http://127.0.0.1:3200/services.html#main",
+   "http://127.0.0.1:3200/index.html",
+   "http://127.0.0.1:3200/about.html",
+   "http://127.0.0.1:3200/services.html",
+   "http://127.0.0.1:3200/gallery-events.html",
+   "http://127.0.0.1:3200/sanctuary.html",
+   "http://127.0.0.1:3200/contact.html",
+   "https://www.youtube.com/@tckstream/live",
+   "http://127.0.0.1:3200/contact.html#directions",
+   "http://127.0.0.1:3200/gallery-events.html#gallery",
+   "https://www.youtube.com/ThornyCroftChapel",
+   "https://www.youtube.com/@TCKchapel"
+  ],
+  "gallery-events": [
+   "http://127.0.0.1:3200/gallery-events.html#main",
+   "http://127.0.0.1:3200/index.html",
+   "http://127.0.0.1:3200/about.html",
+   "http://127.0.0.1:3200/services.html",
+   "http://127.0.0.1:3200/gallery-events.html",
+   "http://127.0.0.1:3200/sanctuary.html",
+   "http://127.0.0.1:3200/contact.html",
+   "https://www.youtube.com/@tckstream/live",
+   "https://www.youtube.com/watch?v=nrznpGDd5Hg",
+   "https://www.youtube.com/watch?v=Wjq4t9uQb1Q",
+   "https://www.youtube.com/watch?v=BtqTXrj0EZo",
+   "https://www.youtube.com/watch?v=L3YE-NH6C9M",
+   "https://www.youtube.com/watch?v=zOiazoSSpTE",
+   "https://www.youtube.com/watch?v=sl-r5sK9cMc",
+   "https://www.youtube.com/watch?v=BkVns3gUgC8",
+   "https://www.youtube.com/watch?v=8WpIRVcAV8U",
+   "https://www.youtube.com/watch?v=4EbQawXY0lM",
+   "https://www.youtube.com/watch?v=JDXs5suy3jw",
+   "https://www.youtube.com/watch?v=OH1YWWQFd1w",
+   "https://www.youtube.com/watch?v=_e-nZjEnyjM",
+   "https://www.youtube.com/watch?v=hTLQkj_MFYI",
+   "https://www.youtube.com/watch?v=3tKeYhxE7Rc",
+   "https://www.youtube.com/watch?v=7rduc6RvlKY",
+   "https://www.youtube.com/watch?v=4zR1eYwNoX0",
+   "https://www.youtube.com/watch?v=5mOYYQSSLy0",
+   "https://www.youtube.com/watch?v=7GrHAnrz944",
+   "https://www.youtube.com/watch?v=t0DWGYJoYjk",
+   "https://www.youtube.com/watch?v=vBv9ZL0nY9g",
+   "https://www.youtube.com/watch?v=j9ENmcaKsmQ",
+   "https://www.youtube.com/watch?v=8W_Lt7GN_hQ",
+   "https://www.youtube.com/ThornyCroftChapel",
+   "http://127.0.0.1:3200/contact.html#directions",
+   "https://www.youtube.com/@TCKchapel"
+  ],
+  "sanctuary": [
+   "http://127.0.0.1:3200/sanctuary.html#main",
+   "http://127.0.0.1:3200/index.html",
+   "http://127.0.0.1:3200/about.html",
+   "http://127.0.0.1:3200/services.html",
+   "http://127.0.0.1:3200/gallery-events.html",
+   "http://127.0.0.1:3200/sanctuary.html",
+   "http://127.0.0.1:3200/contact.html",
+   "https://www.youtube.com/@tckstream/live",
+   "https://www.youtube.com/watch?v=vBv9ZL0nY9g",
+   "tel:(hidden)",
+   "https://standard.ucu.ac.ug/ucu-laucnches-construction-of-new-chapel/",
+   "http://127.0.0.1:3200/contact.html#directions",
+   "https://www.youtube.com/ThornyCroftChapel",
+   "https://www.youtube.com/@TCKchapel"
+  ],
+  "contact": [
+   "http://127.0.0.1:3200/contact.html#main",
+   "http://127.0.0.1:3200/index.html",
+   "http://127.0.0.1:3200/about.html",
+   "http://127.0.0.1:3200/services.html",
+   "http://127.0.0.1:3200/gallery-events.html",
+   "http://127.0.0.1:3200/sanctuary.html",
+   "http://127.0.0.1:3200/contact.html",
+   "https://www.youtube.com/@tckstream/live",
+   "tel:(hidden)",
+   "tel:(hidden)",
+   "tel:(hidden)",
+   "tel:(hidden)",
+   "tel:(hidden)",
+   "https://www.google.com/maps/dir/?api=1&destination=0.3570461,32.7413011",
+   "https://www.google.com/maps/dir/?api=1&destination=Bishop+Tucker+Building+Uganda+Christian+University+Mukono",
+   "https://www.google.com/maps/dir/?api=1&destination=Uganda+Christian+University+Mukono",
+   "https://www.youtube.com/ThornyCroftChapel",
+   "https://www.youtube.com/@TCKchapel",
+   "http://127.0.0.1:3200/contact.html#directions"
+  ]
+ },
+ "browsers": {
+  "chrome": "158.0.8127.37",
+  "msedge": "158.0.4370.45"
+ },
+ "link_count": 62,
+ "bad_links": [
+  [
+   "https://www.youtube.com/@TCKchapel",
+   "APIRequestContext.get: Parse Error: Header overflow\nCall log"
+  ],
+  [
+   "https://www.youtube.com/@tckstream/live",
+   "APIRequestContext.get: Parse Error: Header overflow\nCall log"
+  ],
+  [
+   "https://www.youtube.com/ThornyCroftChapel",
+   "APIRequestContext.get: Parse Error: Header overflow\nCall log"
+  ],
+  [
+   "https://www.youtube.com/watch?v=3tKeYhxE7Rc",
+   "APIRequestContext.get: Parse Error: Header overflow\nCall log"
+  ],
+  [
+   "https://www.youtube.com/watch?v=4EbQawXY0lM",
+   "APIRequestContext.get: Parse Error: Header overflow\nCall log"
+  ],
+  [
+   "https://www.youtube.com/watch?v=4zR1eYwNoX0",
+   "APIRequestContext.get: Parse Error: Header overflow\nCall log"
+  ],
+  [
+   "https://www.youtube.com/watch?v=5mOYYQSSLy0",
+   "APIRequestContext.get: Parse Error: Header overflow\nCall log"
+  ],
+  [
+   "https://www.youtube.com/watch?v=7GrHAnrz944",
+   "APIRequestContext.get: Parse Error: Header overflow\nCall log"
+  ],
+  [
+   "https://www.youtube.com/watch?v=7rduc6RvlKY",
+   "APIRequestContext.get: Parse Error: Header overflow\nCall log"
+  ],
+  [
+   "https://www.youtube.com/watch?v=8W_Lt7GN_hQ",
+   "APIRequestContext.get: Parse Error: Header overflow\nCall log"
+  ],
+  [
+   "https://www.youtube.com/watch?v=8WpIRVcAV8U",
+   "APIRequestContext.get: Parse Error: Header overflow\nCall log"
+  ],
+  [
+   "https://www.youtube.com/watch?v=BkVns3gUgC8",
+   "APIRequestContext.get: Parse Error: Header overflow\nCall log"
+  ],
+  [
+   "https://www.youtube.com/watch?v=BtqTXrj0EZo",
+   "APIRequestContext.get: Parse Error: Header overflow\nCall log"
+  ],
+  [
+   "https://www.youtube.com/watch?v=JDXs5suy3jw",
+   "APIRequestContext.get: Parse Error: Header overflow\nCall log"
+  ],
+  [
+   "https://www.youtube.com/watch?v=L3YE-NH6C9M",
+   "APIRequestContext.get: Parse Error: Header overflow\nCall log"
+  ],
+  [
+   "https://www.youtube.com/watch?v=OH1YWWQFd1w",
+   "APIRequestContext.get: Parse Error: Header overflow\nCall log"
+  ],
+  [
+   "https://www.youtube.com/watch?v=Wjq4t9uQb1Q",
+   "APIRequestContext.get: Parse Error: Header overflow\nCall log"
+  ],
+  [
+   "https://www.youtube.com/watch?v=_e-nZjEnyjM",
+   "APIRequestContext.get: Parse Error: Header overflow\nCall log"
+  ],
+  [
+   "https://www.youtube.com/watch?v=hTLQkj_MFYI",
+   "APIRequestContext.get: Parse Error: Header overflow\nCall log"
+  ],
+  [
+   "https://www.youtube.com/watch?v=j9ENmcaKsmQ",
+   "APIRequestContext.get: Parse Error: Header overflow\nCall log"
+  ],
+  [
+   "https://www.youtube.com/watch?v=nrznpGDd5Hg",
+   "APIRequestContext.get: Parse Error: Header overflow\nCall log"
+  ],
+  [
+   "https://www.youtube.com/watch?v=sl-r5sK9cMc",
+   "APIRequestContext.get: Parse Error: Header overflow\nCall log"
+  ],
+  [
+   "https://www.youtube.com/watch?v=t0DWGYJoYjk",
+   "APIRequestContext.get: Parse Error: Header overflow\nCall log"
+  ],
+  [
+   "https://www.youtube.com/watch?v=vBv9ZL0nY9g",
+   "APIRequestContext.get: Parse Error: Header overflow\nCall log"
+  ],
+  [
+   "https://www.youtube.com/watch?v=zOiazoSSpTE",
+   "APIRequestContext.get: Parse Error: Header overflow\nCall log"
+  ]
+ ],
+ "nav": [
+  "Home",
+  "About",
+  "Services & Ministries",
+  "Events & Gallery",
+  "New Sanctuary",
+  "Contact",
+  "Watch live"
+ ],
+ "tel_links": 5,
+ "whatsapp": 0,
+ "mailto": 0,
+ "video_player": 1,
+ "videos": 22,
+ "video_groups": [
+  "All",
+  "Sunday messages",
+  "Christmas",
+  "Community Worship",
+  "Worship nights",
+  "Special services",
+  "Missions",
+  "New sanctuary",
+  "Children's Sunday"
+ ],
+ "photos": 66,
+ "upcoming": 5,
+ "ministries": 12
+}

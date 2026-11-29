@@ -1,0 +1,9 @@
+{
+ "checked": "29 Nov 2026",
+ "result": "25 of 25 YouTube addresses on the site answer normally (videos through YouTube oEmbed, channels directly). The browser checker could not read them because of a header-size error, so its bad_links list is not a list of broken links.",
+ "found_before_fix": [
+  "Xs-1SJy27_8",
+  "aGgueqrnQQs"
+ ],
+ "found_note": "Both answered 401 (playing on other websites is turned off by the owner). Removed from the site; see issue I12."
+}
