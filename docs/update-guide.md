@@ -1,15 +1,27 @@
 # Update Guide – ThornyCroft Chapel Website
 
-TODO: how to log in to /admin, add an event, add a video, post an announcement.
+## For the chapel: the admin page
+1. Open the website address followed by `/admin`, for example `https://your-site.netlify.app/admin`.
+2. Sign in with your email and password. The first time, open the invitation email and choose a password of at least 10 characters. If you forget it, press **Forgot password**.
+3. Choose **Events**, **Announcements** or **Videos**. Press **Add**, fill in the form and press **Save**. **Edit** and **Delete** are beside every item.
 
-## Sermon videos (automatic)
-New videos from youtube.com/ThornyCroftChapel and youtube.com/@TCKchapel are added to `site/data/videos.json` every three hours by the "Fetch new sermons" workflow on GitHub. To run it at once, open the repository's Actions tab, choose "Fetch new sermons" and press "Run workflow". On a computer: `node tools/fetch-sermons.mjs`.
+Changes are on the website in about a minute.
 
-- To correct a title, speaker or category, edit the entry in `site/data/videos.json`. The workflow never changes an existing entry.
-- To keep a video off the site, delete its entry and add its id to `site/data/videos-hidden.json`, for example `["abc123def45"]`.
+- **Events:** weekly services appear by themselves, so add only special events. Past events disappear from the site.
+- **Announcements:** they show near the top of the home page until the last day you choose.
+- **Videos:** new videos from youtube.com/ThornyCroftChapel and youtube.com/@TCKchapel arrive by themselves every three hours. Edit one to correct its title, speaker or group. A video you delete stays off the site. You can also paste any YouTube link.
+
+If two people save at the same time, the second person is asked to try again, so nothing is lost.
+
+## For the website owner: people who can sign in
+In Netlify open the project, then **Identity**:
+1. Press **Invite users** and enter the person's email address.
+2. Open that person in the list, press **Edit settings** and type `editor` in **Roles**. Without this role they can sign in but cannot change anything.
+3. To remove someone, open them and press **Delete user**.
+
+Keep **Registration** set to **Invite only**.
 
 ## Page text and photos
 Edit `tools/build-pages.mjs`, then run `node tools/build-pages.mjs`. It rewrites the six pages in `site/`, so do not edit those pages by hand.
 
-## Events
-Add one-off events to `site/data/events.json`: `[{"title":"Carol Service","date":"2026-12-20","time":"17:00","place":"Nkoyoyo Hall"}]` (example only). Regular weekly gatherings appear by themselves.
+Each published change uses 15 of the 300 free Netlify credits a month (about 20 publishes), so collect changes and publish them together. Changes made on the admin page use no publish.

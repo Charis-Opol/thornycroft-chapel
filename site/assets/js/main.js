@@ -7,6 +7,11 @@
   const clamp = (n, a = 0, b = 1) => Math.min(b, Math.max(a, n));
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const getJSON = u => fetch(u).then(r => { if (!r.ok) throw Error(u); return r.json(); });
+  /* The live list from the admin page, or the copy that ships with the site */
+  const getList = t => getJSON(`/api/${t}`).catch(() => getJSON(`data/${t}.json`));
+
+  /* Links in admin emails open the home page: pass them on */
+  if (/^#(invite|recovery|confirmation|email_change)_token=/.test(location.hash)) location.replace('/admin/' + location.hash);
 
   /* ---------- Menu ---------- */
   const menu = $('.menu'), nav = $('.nav');
@@ -23,7 +28,7 @@
   const P = [
     { day: 0, s: '07:30', e: '09:30', n: 'Sunday 1st Service', v: '' },
     { day: 0, s: '09:30', e: '11:30', n: 'Sunday 2nd Service', v: 'Nkoyoyo Hall' },
-    { day: 0, s: '09:30', e: '11:30', n: 'Children’s & Teens Church', v: 'Chapel' },
+    { day: 0, s: '09:30', e: '11:30', n: 'Children’s & Teens Church', v: 'Bishop Tucker Building' },
     { day: 1, s: '13:00', n: 'Lunch Hour Fellowship', v: 'UCU Chapel' },
     { day: 2, s: '12:00', e: '13:00', n: 'Community Worship', v: 'Nkoyoyo Hall' },
     { day: 3, s: '13:00', n: 'Lunch Hour Fellowship', v: 'UCU Chapel' },
@@ -91,8 +96,17 @@
         .filter(x => !x.reg || !(seen[x.n] = (seen[x.n] || 0) + 1, seen[x.n] > 1)).slice(0, 8)
         .map(x => `<li><div class="dt"><b>${x.d.getUTCDate()}</b> ${MN[x.d.getUTCMonth()]}</div><div><h3>${esc(x.n)}</h3><span class="mut">${DN[x.d.getUTCDay()]}${x.w ? `, ${x.w}` : ''}</span></div><span class="mut v">${esc(x.v)}</span></li>`).join('');
     };
-    getJSON('data/events.json').then(draw).catch(() => draw([]));
+    getList('events').then(draw).catch(() => draw([]));
   }
+
+  /* ---------- Announcements ---------- */
+  const news = $('.news');
+  if (news) getList('announcements').then(a => {
+    const now = local().toISOString().slice(0, 10), l = a.filter(x => !x.until || x.until >= now);
+    if (!l.length) return;
+    $('ul', news).innerHTML = l.map(x => `<li><h3>${esc(x.title)}</h3>${x.text ? `<p>${esc(x.text)}</p>` : ''}${/^https:\/\//.test(x.link) ? `<a class="tlink" href="${esc(x.link)}">Find out more</a>` : ''}</li>`).join('');
+    news.hidden = false;
+  }).catch(() => { });
 
   /* ---------- Videos: thumbnail first, player only when tapped ---------- */
   const nd = d => { const [y, m, a] = d.split('-'); return `${+a} ${MN[m - 1]} ${y}`; };
@@ -106,7 +120,7 @@
     $('.fr', a).innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${a.dataset.list ? `videoseries?list=${encodeURIComponent(a.dataset.list)}&` : `${encodeURIComponent(a.dataset.yt)}?`}autoplay=1&rel=0" title="${esc(title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
   });
   const wm = $('.watch .main'), vg = $('.vgrid');
-  if (wm || vg) getJSON('data/videos.json').then(vs => {
+  if (wm || vg) getList('videos').then(vs => {
     vs.sort((a, b) => a.date < b.date ? 1 : -1);
     if (wm && vs.length && Date.now() - Date.parse(vs[0].date) > 12 * DAY) {
       /* List not refreshed lately: the player opens the channel's uploads, newest first */
@@ -171,7 +185,7 @@
         slides[i].classList.remove('on'); slides[n].classList.add('on'); if (isV(slides[n])) { slides[n].currentTime = 0; slides[n].play().catch(() => { }); } if (isV(slides[i])) slides[i].pause(); i = n; load(slides[(n + 1) % slides.length]);
       }, 5200);
       const hb = $('.rose .hold');
-      hb.onclick = () => { hold = !hold; hb.textContent = hold ? 'Play' : 'Pause'; if (isV(slides[i])) hold ? slides[i].pause() : slides[i].play(); };
+      hb.onclick = () => { hold = !hold; hb.classList.toggle('off', hold); hb.setAttribute('aria-label', hold ? 'Play' : 'Pause'); if (isV(slides[i])) hold ? slides[i].pause() : slides[i].play(); };
       const rose = $('.rose'), hero = $('.hero');
       if (matchMedia('(hover:hover)').matches) hero.addEventListener('pointermove', e => {
         rose.style.transform = `translate(${(e.clientX / innerWidth - .5) * -16}px,${(e.clientY / innerHeight - .5) * -12}px)`;
@@ -191,7 +205,7 @@
   const clips = $$('.reels video');
   if (clips.length) {
     const b = $('.motion .pz'); let off = still;
-    const label = () => b.textContent = off ? 'Play videos' : 'Pause videos';
+    const label = () => { b.classList.toggle('off', off); b.setAttribute('aria-label', off ? 'Play videos' : 'Pause videos'); };
     const vis = new Set(), run = v => !off && vis.has(v) ? v.play().catch(() => { }) : v.pause();
     b.onclick = () => { off = !off; label(); clips.forEach(run); }; label();
     const o = new IntersectionObserver(es => es.forEach(e => { e.isIntersecting ? vis.add(e.target) : vis.delete(e.target); run(e.target); }), { threshold: .2 });
