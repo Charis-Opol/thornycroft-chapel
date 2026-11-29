@@ -1,7 +1,7 @@
 {
  "pages": {
   "chrome 360 index": {
-   "load_ms": 3879,
+   "load_ms": 4453,
    "kb": 593,
    "sideways_px": 0,
    "images": 76,
@@ -9,15 +9,15 @@
    "errors": []
   },
   "chrome 360 about": {
-   "load_ms": 2437,
-   "kb": 386,
+   "load_ms": 2269,
+   "kb": 373,
    "sideways_px": 0,
    "images": 11,
    "no_alt_attr": 0,
    "errors": []
   },
   "chrome 360 services": {
-   "load_ms": 2377,
+   "load_ms": 2429,
    "kb": 364,
    "sideways_px": 0,
    "images": 24,
@@ -25,15 +25,15 @@
    "errors": []
   },
   "chrome 360 gallery-events": {
-   "load_ms": 2753,
-   "kb": 368,
+   "load_ms": 2640,
+   "kb": 369,
    "sideways_px": 0,
    "images": 94,
    "no_alt_attr": 0,
    "errors": []
   },
   "chrome 360 sanctuary": {
-   "load_ms": 3014,
+   "load_ms": 3245,
    "kb": 391,
    "sideways_px": 0,
    "images": 6,
@@ -41,7 +41,7 @@
    "errors": []
   },
   "chrome 360 contact": {
-   "load_ms": 3325,
+   "load_ms": 5409,
    "kb": 487,
    "sideways_px": 0,
    "images": 5,
@@ -49,7 +49,7 @@
    "errors": []
   },
   "chrome 1366 index": {
-   "load_ms": 2120,
+   "load_ms": 2380,
    "kb": 609,
    "sideways_px": 0,
    "images": 76,
@@ -57,23 +57,23 @@
    "errors": []
   },
   "chrome 1366 about": {
-   "load_ms": 151,
-   "kb": 410,
+   "load_ms": 205,
+   "kb": 463,
    "sideways_px": 0,
    "images": 11,
    "no_alt_attr": 0,
    "errors": []
   },
   "chrome 1366 services": {
-   "load_ms": 165,
-   "kb": 603,
+   "load_ms": 193,
+   "kb": 964,
    "sideways_px": 0,
    "images": 24,
    "no_alt_attr": 0,
    "errors": []
   },
   "chrome 1366 gallery-events": {
-   "load_ms": 163,
+   "load_ms": 165,
    "kb": 371,
    "sideways_px": 0,
    "images": 94,
@@ -81,15 +81,15 @@
    "errors": []
   },
   "chrome 1366 sanctuary": {
-   "load_ms": 178,
-   "kb": 357,
+   "load_ms": 230,
+   "kb": 369,
    "sideways_px": 0,
    "images": 6,
    "no_alt_attr": 0,
    "errors": []
   },
   "chrome 1366 contact": {
-   "load_ms": 2202,
+   "load_ms": 6077,
    "kb": 499,
    "sideways_px": 0,
    "images": 5,
@@ -97,39 +97,39 @@
    "errors": []
   },
   "msedge 360 index": {
-   "load_ms": 422,
-   "kb": 549,
+   "load_ms": 459,
+   "kb": 546,
    "sideways_px": 0,
    "images": 76,
    "no_alt_attr": 0,
    "errors": []
   },
   "msedge 360 about": {
-   "load_ms": 167,
-   "kb": 386,
+   "load_ms": 203,
+   "kb": 428,
    "sideways_px": 0,
    "images": 11,
    "no_alt_attr": 0,
    "errors": []
   },
   "msedge 360 services": {
-   "load_ms": 179,
-   "kb": 376,
+   "load_ms": 169,
+   "kb": 437,
    "sideways_px": 0,
    "images": 24,
    "no_alt_attr": 0,
    "errors": []
   },
   "msedge 360 gallery-events": {
-   "load_ms": 186,
-   "kb": 367,
+   "load_ms": 208,
+   "kb": 383,
    "sideways_px": 0,
    "images": 94,
    "no_alt_attr": 0,
    "errors": []
   },
   "msedge 360 sanctuary": {
-   "load_ms": 247,
+   "load_ms": 203,
    "kb": 391,
    "sideways_px": 0,
    "images": 6,
@@ -137,7 +137,7 @@
    "errors": []
   },
   "msedge 360 contact": {
-   "load_ms": 1966,
+   "load_ms": 2384,
    "kb": 487,
    "sideways_px": 0,
    "images": 5,
@@ -145,7 +145,7 @@
    "errors": []
   },
   "msedge 1366 index": {
-   "load_ms": 2250,
+   "load_ms": 2383,
    "kb": 609,
    "sideways_px": 0,
    "images": 76,
@@ -153,23 +153,23 @@
    "errors": []
   },
   "msedge 1366 about": {
-   "load_ms": 164,
-   "kb": 421,
+   "load_ms": 238,
+   "kb": 463,
    "sideways_px": 0,
    "images": 11,
    "no_alt_attr": 0,
    "errors": []
   },
   "msedge 1366 services": {
-   "load_ms": 169,
-   "kb": 603,
+   "load_ms": 255,
+   "kb": 975,
    "sideways_px": 0,
    "images": 24,
    "no_alt_attr": 0,
    "errors": []
   },
   "msedge 1366 gallery-events": {
-   "load_ms": 168,
+   "load_ms": 192,
    "kb": 383,
    "sideways_px": 0,
    "images": 94,
@@ -177,7 +177,7 @@
    "errors": []
   },
   "msedge 1366 sanctuary": {
-   "load_ms": 235,
+   "load_ms": 228,
    "kb": 369,
    "sideways_px": 0,
    "images": 6,
@@ -185,7 +185,7 @@
    "errors": []
   },
   "msedge 1366 contact": {
-   "load_ms": 2057,
+   "load_ms": 2301,
    "kb": 487,
    "sideways_px": 0,
    "images": 5,

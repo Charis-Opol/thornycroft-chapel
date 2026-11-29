@@ -1,3 +1,58 @@
+c39fe54  2026-11-29 20:13:11 +0300  Add email and giving sections, remove phone numbers, record exam-period risk
+
+ README.md                                          |   3 +
+ evidence/2026-11-29_build/about_1366.jpg           | Bin 83220 -> 83221 bytes
+ evidence/2026-11-29_build/about_360.jpg            | Bin 37343 -> 37361 bytes
+ evidence/2026-11-29_build/contact_1366.jpg         | Bin 95139 -> 95109 bytes
+ evidence/2026-11-29_build/contact_360.jpg          | Bin 41007 -> 41145 bytes
+ evidence/2026-11-29_build/gallery-events_1366.jpg  | Bin 86295 -> 86301 bytes
+ evidence/2026-11-29_build/gallery-events_360.jpg   | Bin 38495 -> 38481 bytes
+ evidence/2026-11-29_build/index_1366.jpg           | Bin 95491 -> 89694 bytes
+ evidence/2026-11-29_build/index_360.jpg            | Bin 33729 -> 33724 bytes
+ evidence/2026-11-29_build/sanctuary_1366.jpg       | Bin 106345 -> 106323 bytes
+ evidence/2026-11-29_build/services_1366.jpg        | Bin 82334 -> 82277 bytes
+ evidence/2026-11-29_build/services_360.jpg         | Bin 36697 -> 36702 bytes
+ evidence/2026-11-29_exam-timetable/README.md       |   1 +
+ evidence/2026-11-29_git-history.txt                |  58 +++++++++
+ evidence/README.md                                 |   1 +
+ ...ARIS_ThornyCroft_Build_Plan_and_Asset_List.docx | Bin 17767 -> 17793 bytes
+ ...OPOL_CHARIS_ThornyCroft_Communication_Plan.docx | Bin 23350 -> 23354 bytes
+ .../OPOL_CHARIS_ThornyCroft_Project_Charter.docx   | Bin 30429 -> 30429 bytes
+ ...yCroft_Requirements_and_Content_Collection.docx | Bin 27090 -> 27120 bytes
+ .../OPOL_CHARIS_ThornyCroft_Risk_Register.docx     | Bin 23445 -> 23573 bytes
+ ...OL_CHARIS_ThornyCroft_Stakeholder_Register.docx | Bin 23512 -> 23512 bytes
+ pm/01-planning/OPOL_CHARIS_ThornyCroft_WBS.docx    | Bin 23712 -> 23707 bytes
+ pm/01-planning/ThornyCroft_Budget.xlsx             | Bin 13851 -> 13887 bytes
+ pm/01-planning/ThornyCroft_Schedule_Gantt.xlsx     | Bin 37544 -> 37609 bytes
+ .../OPOL_CHARIS_ThornyCroft_Change_Log.docx        | Bin 21519 -> 21867 bytes
+ .../OPOL_CHARIS_ThornyCroft_Issue_Log.docx         | Bin 21994 -> 22242 bytes
+ .../OPOL_CHARIS_ThornyCroft_Progress_Update_1.docx | Bin 20889 -> 20940 bytes
+ .../OPOL_CHARIS_ThornyCroft_Progress_Update_2.docx | Bin 20892 -> 20942 bytes
+ ...HARIS_ThornyCroft_Quality_and_Test_Results.docx | Bin 21832 -> 21835 bytes
+ ...OL_CHARIS_ThornyCroft_Status_Report_Day_12.docx | Bin 20691 -> 20774 bytes
+ .../OPOL_CHARIS_ThornyCroft_Acceptance_Record.docx | Bin 20473 -> 20525 bytes
+ .../OPOL_CHARIS_ThornyCroft_Archive_Index.docx     | Bin 20609 -> 20660 bytes
+ .../OPOL_CHARIS_ThornyCroft_Handover_Record.docx   | Bin 20789 -> 20789 bytes
+ .../OPOL_CHARIS_ThornyCroft_Lessons_Learned.docx   | Bin 20464 -> 20623 bytes
+ ...ThornyCroft_Planned_vs_Actual_and_Payments.docx | Bin 20305 -> 20305 bytes
+ pm/04-defence/key-decisions-cheatsheet.md          |   8 +-
+ report/OPOL_CHARIS_SYE3104_Final_Report_DRAFT.docx | Bin 372700 -> 367250 bytes
+ report/OPOL_CHARIS_SYE3104_Final_Report_DRAFT.pdf  | Bin 664963 -> 671857 bytes
+ report/author_queries.md                           |   1 +
+ site/about.html                                    |  20 ++-
+ site/assets/css/styles.css                         |  18 ++-
+ site/assets/img/gallery/youth-bench-s.webp         | Bin 0 -> 86174 bytes
+ site/assets/img/gallery/youth-bench.webp           | Bin 0 -> 184406 bytes
+ site/assets/js/main.js                             |  12 +-
+ site/contact.html                                  |  19 +--
+ site/gallery-events.html                           |   4 +-
+ site/index.html                                    |  14 +--
+ site/sanctuary.html                                |   6 +-
+ site/services.html                                 |   8 +-
+ tests/results/2026-11-29_local-checks.json         | 139 +++++++++++----------
+ tests/test-plan.md                                 |   4 +-
+ tools/build-pages.mjs                              |  52 +++++---
+ 52 files changed, 247 insertions(+), 121 deletions(-)
 04f23aa  2026-11-29 19:55:18 +0300  Updated project management work.
 
  README.md                                          |  11 +-

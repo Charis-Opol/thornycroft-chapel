@@ -27,5 +27,26 @@ Six pages and the admin page are built and pass local tests. Deployment, the Cha
 ## Status, 29 November 2026 (Day 12)
 Six pages and the admin page are built and pass local tests. Deployment, the Chaplain's approval, written photo consent and phone tests are outstanding.
 
+## Status, 29 November 2026 (Day 12)
+Six pages and the admin page are built and pass local tests. Deployment, the Chaplain's approval, written photo consent and phone tests are outstanding.
+
+## Status, 29 November 2026 (Day 12)
+Six pages and the admin page are built and pass local tests. Deployment, the Chaplain's approval, written photo consent and phone tests are outstanding.
+
+## Status, 29 November 2026 (Day 12)
+Six pages and the admin page are built and pass local tests. Deployment, the Chaplain's approval, written photo consent and phone tests are outstanding.
+
+## Status, 29 November 2026 (Day 12)
+Six pages and the admin page are built and pass local tests. Deployment, the Chaplain's approval, written photo consent and phone tests are outstanding.
+
+## Status, 29 November 2026 (Day 12)
+Six pages and the admin page are built and pass local tests. Deployment, the Chaplain's approval, written photo consent and phone tests are outstanding.
+
+## Status, 29 November 2026 (Day 12)
+Six pages and the admin page are built and pass local tests. Deployment, the Chaplain's approval, written photo consent and phone tests are outstanding.
+
+## Status, 29 November 2026 (Day 12)
+Six pages and the admin page are built and pass local tests. Deployment, the Chaplain's approval, written photo consent and phone tests are outstanding.
+
 ## Run locally
 Open `site/index.html` in a browser, or serve the folder: `npx serve site`.

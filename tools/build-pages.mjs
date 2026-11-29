@@ -92,7 +92,7 @@ const MIN = [
   ['discipleship', 'Discipleship', 'Growing up in Christ together, one open Bible and one table at a time.', im('disc-study', 'Students studying open Bibles around a long table', '', '-s')],
   ['missions', 'Missions', 'Taking the good news beyond the campus gate, and giving students a way to go.', im('mission-team', 'The mission team standing on the lawn in front of a brick building', '', '-s')],
   ['regional', 'Regional & Faculty Fellowships', 'A home from home for students, gathered with others from the same part of the country or the same faculty.', ART('#c9165f')],
-  ['youth', 'Youth Ministry', 'Young people meeting under the trees to pray, play and open the Bible together.', im('youth-bench', 'Young people smiling together on benches under the trees', 'style="object-position:100% 50%"', '-s')],
+  ['youth', 'Youth Ministry', 'Young people meeting under the trees to pray, play and open the Bible together.', im('youth-bench', 'Young people smiling together on benches under the trees', 'style="object-position:88% 50%"', '-s')],
   ['mothers', 'Mothers’ Union & CWF', 'The Mothers’ Union and Christian Women Fellowship: women of the chapel praying, serving and raising families in faith.', im('mu-stage', 'Women of the Mothers’ Union and Christian Women Fellowship in green on stage', '', '-s')],
   ['fathers', 'Fathers’ Union', 'Men of the chapel meeting to learn, pray and strengthen their families.', im('fathers-man-talk', 'Two men on stage at the Fathers’ Union Man to Man talk', '', '-s')],
   ['camps', 'Children and Youth Camps', 'Days away for Scripture, prayer and friendship that last long after everyone goes home.', im('camp-arrive', 'Young people arriving at camp with their bags', '', '-s')]
@@ -207,6 +207,7 @@ ${phero('Who we are', 'The worshipping community of Uganda Christian University,
   <div><h2>Our vision</h2><p>A mature Christ-Centered Community equipped to transform society.</p></div>
   <div><h2>Our mission</h2><p>To minister to university students and all God’s people through pastoral care, evangelism, and discipleship.</p></div>
 </div></section>
+<section class="sec on-blue values" id="values"><div class="wrap"><h2 data-r>Our core values</h2><ul>${['Christ-Centeredness', 'Diligence', 'Integrity', 'Servanthood', 'Stewardship', 'Christian Love'].map((v, i) => `<li data-r style="--i:${i}">${v}</li>`).join('')}</ul></div></section>
 <section class="sec"><div class="wrap"><div class="strands">
   <article>${arch('prayer-raise', 'A chaplain leading prayer with a hand raised')}<h3>Pastoral care</h3><p>Chaplains who listen, pray and walk with you. Write to us whenever you need one.</p></article>
   <article>${arch('alpha-host', 'Students hosting an Alpha session', 1)}<h3>Evangelism</h3><p>Sharing the good news on campus and beyond it, through Alpha, missions and everyday friendship.</p></article>
