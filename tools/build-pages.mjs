@@ -62,6 +62,7 @@ ${body}
     <div>
       <div class="logos"><img src="assets/img/logos/tck.png" alt="" width="84" height="83" loading="lazy"><span class="p"><img src="assets/img/logos/ucu.png" alt="Uganda Christian University" width="202" height="44" loading="lazy"></span></div>
       <p>Thornycroft Chapel Kyaggwe<br>Uganda Christian University, Mukono</p>
+      <p>Chaplaincy offices: <a href="contact.html#bishop-tucker">Bishop Tucker Building</a></p>
     </div>
     <div>
       <h2>Sundays</h2>
@@ -111,7 +112,7 @@ const DIRS = `<div class="dirs" id="directions">
   <div class="pick"><h2>Find your way</h2>
     <div class="chips" role="group" aria-label="Choose a venue"><button type="button" aria-pressed="true" data-q="0.3570461,32.7413011">Nkoyoyo Hall</button><button type="button" aria-pressed="false" data-q="0.3547018,32.7404120">Bishop Tucker Building</button><button type="button" aria-pressed="false" data-q="0.3547018,32.7404120">UCU Chapel</button></div>
     <div class="how" data-for="0"><h3>Nkoyoyo Hall</h3><p>Both Sunday services, Community Worship and MUCUF Fellowship. The hall is on Mukono Hill, on the UCU main campus, off Bishop Tucker Road.</p><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=0.3570461,32.7413011">Directions to Nkoyoyo Hall</a></div>
-    <div class="how" data-for="1"><h3>Bishop Tucker Building</h3><p>Children’s and Teens Church. Come to the UCU main campus on Mukono Hill, then ask at the gate for the Bishop Tucker Building.</p><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Bishop+Tucker+Building+Uganda+Christian+University+Mukono">Directions to Bishop Tucker Building</a></div>
+    <div class="how" id="bishop-tucker" data-for="1"><h3>Bishop Tucker Building</h3><p>The chaplaincy offices, and Children’s and Teens Church on Sundays. Come to the UCU main campus on Mukono Hill, then ask at the gate for the Bishop Tucker Building.</p><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Bishop+Tucker+Building+Uganda+Christian+University+Mukono">Directions to Bishop Tucker Building</a></div>
     <div class="how" data-for="2"><h3>UCU Chapel</h3><p>Lunch Hour Fellowships. Come to the UCU main campus on Mukono Hill, then ask at the gate for the chapel.</p><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Uganda+Christian+University+Mukono">Directions to UCU Chapel</a></div>
   </div>
   <iframe title="Map of the chosen venue" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=32.7378,0.3544,32.7448,0.3597&amp;layer=mapnik&amp;marker=0.3570461,32.7413011" referrerpolicy="no-referrer-when-downgrade"></iframe>
@@ -209,11 +210,11 @@ ${phero('Who we are', 'The worshipping community of Uganda Christian University,
 </div></section>
 <section class="sec on-blue values" id="values"><div class="wrap"><h2 data-r>Our core values</h2><ul>${['Christ-Centeredness', 'Diligence', 'Integrity', 'Servanthood', 'Stewardship', 'Christian Love'].map((v, i) => `<li data-r style="--i:${i}">${v}</li>`).join('')}</ul></div></section>
 <section class="sec"><div class="wrap"><div class="strands">
-  <article>${arch('prayer-raise', 'A chaplain leading prayer with a hand raised')}<h3>Pastoral care</h3><p>Chaplains who listen, pray and walk with you. Write to us whenever you need one.</p></article>
+  <article>${arch('prayer-raise', 'A chaplain leading prayer with a hand raised')}<h3>Pastoral care</h3><p>Chaplains who listen, pray and walk with you. Write to us, or come to the chaplaincy offices in the Bishop Tucker Building.</p></article>
   <article>${arch('alpha-host', 'Students hosting an Alpha session', 1)}<h3>Evangelism</h3><p>Sharing the good news on campus and beyond it, through Alpha, missions and everyday friendship.</p></article>
   <article>${arch('disc-read', 'Students reading the Bible together', 2)}<h3>Discipleship</h3><p>Learning to follow Jesus together, in cells, around tables and over open Bibles.</p></article>
 </div></div></section>
-<section class="sec on-sky" id="leadership"><div class="wrap"><h2 data-r>Your chaplains</h2>${LEADS}</div></section>
+<section class="sec on-sky" id="leadership"><div class="wrap"><h2 data-r>Your chaplains</h2><p class="lede" style="margin-top:20px">The chaplaincy offices are in the Bishop Tucker Building, on the main campus in Mukono. <a class="tlink" href="contact.html#bishop-tucker">Get directions</a></p>${LEADS}</div></section>
 <section class="sec"><div class="wrap expect">
   <div class="trio">${arch('choir-men', 'Choir members in purple robes')}${arch('alpha-read', 'A student reading at a chapel gathering', 1)}${arch('family-greet', 'Church members greeting one another outside', 2)}</div>
   <div><h2 data-r>Your first Sunday</h2><dl>
@@ -231,7 +232,7 @@ ${phero('Worship and belong', 'Sunday services, midweek worship and twelve minis
 <section class="sec" id="ministries"><div class="wrap"><h2 data-r>Find your ministry</h2>
   <div class="mins">${MIN.map(([id, n, d, m], i) => `<article class="min" id="${id}"><div class="arch" data-r="arch" style="--i:${i % 4}">${m}</div><h3>${amp(n)}</h3><p>${d}</p></article>`).join('')}</div></div></section>
 <section class="sec kids"><div class="wrap">
-  <div><h2 data-r>Let the children come</h2><p class="lede" data-r style="--i:1">Every Sunday from 9:30 to 11:30 am, children and teens have a church of their own: singing, story time and big circles on the grass.</p><div class="btns"><a class="btn" href="contact.html#directions">Find the Bishop Tucker Building</a><a class="btn line" href="gallery-events.html#gallery">More photos</a></div></div>
+  <div><h2 data-r>Let the children come</h2><p class="lede" data-r style="--i:1">Every Sunday from 9:30 to 11:30 am, children and teens have a church of their own: singing, story time and big circles on the grass.</p><div class="btns"><a class="btn" href="contact.html#bishop-tucker">Find the Bishop Tucker Building</a><a class="btn line" href="gallery-events.html#gallery">More photos</a></div></div>
   <div class="trio">${arch('children-story', 'A teacher telling a story to seated children')}${arch('children-circle', 'Children holding hands in a circle on the lawn', 1)}${arch('children-palms', 'Children raising palm branches', 2)}</div>
   <div class="wide" data-r>${im('children-colour', 'Children covered in bright powder, cheering')}</div>
 </div></section>
@@ -286,11 +287,11 @@ page('sanctuary', 'The New Sanctuary | Thornycroft Chapel Kyaggwe', 'The new Tho
 
 /* ---------- Contact ---------- */
 page('contact', 'Contact | Thornycroft Chapel Kyaggwe', 'Email or find Thornycroft Chapel Kyaggwe at Uganda Christian University, Mukono.', `
-${phero('Come and say hello', 'Send us an email, watch from where you are, or walk in on Sunday.', 'circle-trees', 'A group in conversation under the trees on campus')}
+${phero('Come and say hello', 'Send us an email, visit the chaplaincy offices, or walk in on Sunday.', 'circle-trees', 'A group in conversation under the trees on campus')}
 <section class="sec" id="email"><div class="wrap"><h2 data-r>Send us an email</h2>
   <p class="lede" style="margin-top:20px">Ask a question, share a prayer request or find your ministry.</p>
   <a class="mailbig" href="mailto:${MAIL}">${MAIL.replace('_', '_<wbr>').replace('@', '<wbr>@')}</a>
   <div class="btns plain"><a class="btn" href="mailto:${MAIL}?subject=A%20question%20for%20the%20chapel">Ask a question</a><a class="btn line" href="mailto:${MAIL}?subject=Prayer%20request">Ask for prayer</a><a class="btn line" href="mailto:${MAIL}?subject=Joining%20a%20ministry">Join a ministry</a><button class="btn line" type="button" data-copy="${MAIL}">Copy address</button></div></div></section>
 <section class="sec on-sky"><div class="wrap">${DIRS}</div></section>
-<section class="sec"><div class="wrap ways"><div><h2>Sundays</h2><p class="lede" style="margin-top:20px">1st Service 7:30 am and 2nd Service 9:30 am, both at Nkoyoyo Hall. Children’s and Teens Church 9:30 am at the Bishop Tucker Building.</p></div><div><h2>Online</h2><p class="lede" style="margin-top:20px">Watch on YouTube at <a class="tlink" href="https://www.youtube.com/ThornyCroftChapel">ThornyCroft Chapel</a> and <a class="tlink" href="https://www.youtube.com/@TCKchapel">TCKchapel</a>.</p></div></div></section>`);
+<section class="sec"><div class="wrap ways"><div><h2>Chaplaincy offices</h2><p class="lede" style="margin-top:20px">Find the chaplaincy offices in the Bishop Tucker Building, on the UCU main campus in Mukono. <a class="tlink" href="#bishop-tucker">Get directions</a></p></div><div><h2>Sundays</h2><p class="lede" style="margin-top:20px">1st Service 7:30 am and 2nd Service 9:30 am, both at Nkoyoyo Hall. Children’s and Teens Church 9:30 am at the Bishop Tucker Building.</p></div><div><h2>Online</h2><p class="lede" style="margin-top:20px">Watch on YouTube at <a class="tlink" href="https://www.youtube.com/ThornyCroftChapel">ThornyCroft Chapel</a> and <a class="tlink" href="https://www.youtube.com/@TCKchapel">TCKchapel</a>.</p></div></div></section>`);
 console.log('ok');

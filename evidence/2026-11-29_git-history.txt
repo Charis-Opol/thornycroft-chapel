@@ -1,3 +1,50 @@
+5f58ece  2026-11-29 21:36:46 +0300  Record exam delays, level home page doors, add core values, standardise documents
+
+ README.md                                          |  21 +++++++
+ docs/ThornyCroft_Update_Guide.docx                 | Bin 0 -> 21758 bytes
+ evidence/2026-11-29_build/about_1366.jpg           | Bin 83221 -> 83249 bytes
+ evidence/2026-11-29_build/about_360.jpg            | Bin 37361 -> 37343 bytes
+ evidence/2026-11-29_build/contact_1366.jpg         | Bin 95109 -> 94980 bytes
+ evidence/2026-11-29_build/contact_360.jpg          | Bin 41145 -> 40881 bytes
+ evidence/2026-11-29_build/gallery-events_1366.jpg  | Bin 86301 -> 86288 bytes
+ evidence/2026-11-29_build/gallery-events_360.jpg   | Bin 38481 -> 38476 bytes
+ evidence/2026-11-29_build/index_1366.jpg           | Bin 89694 -> 89791 bytes
+ evidence/2026-11-29_build/index_360.jpg            | Bin 33724 -> 37654 bytes
+ evidence/2026-11-29_build/sanctuary_1366.jpg       | Bin 106323 -> 106343 bytes
+ evidence/2026-11-29_build/services_1366.jpg        | Bin 82277 -> 82161 bytes
+ evidence/2026-11-29_build/services_360.jpg         | Bin 36702 -> 36674 bytes
+ evidence/2026-11-29_git-history.txt                |  55 ++++++++++++++++
+ ...ARIS_ThornyCroft_Build_Plan_and_Asset_List.docx | Bin 17793 -> 19400 bytes
+ ...OPOL_CHARIS_ThornyCroft_Communication_Plan.docx | Bin 23354 -> 25255 bytes
+ .../OPOL_CHARIS_ThornyCroft_Project_Charter.docx   | Bin 30429 -> 30994 bytes
+ ...yCroft_Requirements_and_Content_Collection.docx | Bin 27120 -> 29796 bytes
+ .../OPOL_CHARIS_ThornyCroft_Risk_Register.docx     | Bin 23573 -> 25473 bytes
+ ...OL_CHARIS_ThornyCroft_Stakeholder_Register.docx | Bin 23512 -> 25280 bytes
+ pm/01-planning/OPOL_CHARIS_ThornyCroft_WBS.docx    | Bin 23707 -> 26346 bytes
+ pm/01-planning/ThornyCroft_Budget.xlsx             | Bin 13887 -> 14540 bytes
+ pm/01-planning/ThornyCroft_Schedule_Gantt.xlsx     | Bin 37609 -> 38374 bytes
+ .../OPOL_CHARIS_ThornyCroft_Change_Log.docx        | Bin 21867 -> 23151 bytes
+ .../OPOL_CHARIS_ThornyCroft_Issue_Log.docx         | Bin 22242 -> 24858 bytes
+ .../OPOL_CHARIS_ThornyCroft_Progress_Update_1.docx | Bin 20940 -> 22123 bytes
+ .../OPOL_CHARIS_ThornyCroft_Progress_Update_2.docx | Bin 20942 -> 22128 bytes
+ ...HARIS_ThornyCroft_Quality_and_Test_Results.docx | Bin 21835 -> 23126 bytes
+ ...OL_CHARIS_ThornyCroft_Status_Report_Day_12.docx | Bin 20774 -> 22879 bytes
+ .../OPOL_CHARIS_ThornyCroft_Acceptance_Record.docx | Bin 20525 -> 21677 bytes
+ .../OPOL_CHARIS_ThornyCroft_Archive_Index.docx     | Bin 20660 -> 21854 bytes
+ .../OPOL_CHARIS_ThornyCroft_Handover_Record.docx   | Bin 20789 -> 22021 bytes
+ .../OPOL_CHARIS_ThornyCroft_Lessons_Learned.docx   | Bin 20623 -> 21754 bytes
+ ...ThornyCroft_Planned_vs_Actual_and_Payments.docx | Bin 20305 -> 21521 bytes
+ ...ARIS_ThornyCroft_Key_Decisions_and_Defence.docx | Bin 0 -> 23970 bytes
+ report/OPOL_CHARIS_SYE3104_Final_Report_DRAFT.docx | Bin 367250 -> 369027 bytes
+ report/OPOL_CHARIS_SYE3104_Final_Report_DRAFT.pdf  | Bin 671857 -> 625897 bytes
+ site/about.html                                    |   1 +
+ site/assets/css/styles.css                         |  13 ++--
+ site/index.html                                    |   2 +-
+ site/services.html                                 |   2 +-
+ ...L_CHARIS_ThornyCroft_Test_Plan_and_Results.docx | Bin 0 -> 22191 bytes
+ tests/results/2026-11-29_local-checks.json         |  70 ++++++++++-----------
+ tools/build-pages.mjs                              |   3 +-
+ 44 files changed, 124 insertions(+), 43 deletions(-)
 c39fe54  2026-11-29 20:13:11 +0300  Add email and giving sections, remove phone numbers, record exam-period risk
 
  README.md                                          |   3 +

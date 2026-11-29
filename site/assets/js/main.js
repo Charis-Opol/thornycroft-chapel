@@ -231,6 +231,8 @@
       if (map) f.src = `https://www.openstreetmap.org/export/embed.html?bbox=${lo - .0035},${la - .00265},${lo + .0035},${la + .00265}&layer=mapnik&marker=${la},${lo}`;
     };
     bs.forEach((b, i) => b.onclick = () => pick(i, true)); pick(0);
+    const byHash = () => { if (location.hash === '#bishop-tucker') { pick(1, true); d.scrollIntoView(); } };
+    byHash(); addEventListener('hashchange', byHash); addEventListener('load', () => setTimeout(byHash, 60));
   });
 
   /* ---------- Vision and mission light up word by word ---------- */

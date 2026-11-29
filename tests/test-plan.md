@@ -15,7 +15,7 @@ Local results only. Raw files: `tests/results/`. "Due" means not yet done.
 | T9 | N2 | Load under 5 s, simulated mobile, 3 runs | Chrome | Pass: 2.3 to 4.6 s median | 29 Nov 2026 |
 | T10 | N3 | Two devices, two browsers | Phone | Due |  |
 | T11 | N8 | Wrong password, no role, signed out, foreign site, stale save | Chrome, stand-in sign-in | Pass locally; live due | 29 Nov 2026 |
-| T12 | Q5 | 59 web addresses, no broken links | Chrome and direct check | Pass | 29 Nov 2026 |
+| T12 | Q5 | 60 web addresses, no broken links | Chrome and direct check | Pass | 29 Nov 2026 |
 | T13 | Q7 | Alt attribute on every image | Laptop, Chrome 158 and Edge 158, local site | Pass | 29 Nov 2026 |
 | T14 | N2, N8 | Repeat T3, T9, T11, T12 on the live site |  | Due |  |
 | T15 | N3 | Testers 2 to 3 run this plan |  | Due |  |

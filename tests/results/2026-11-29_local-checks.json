@@ -1,15 +1,15 @@
 {
  "pages": {
   "chrome 360 index": {
-   "load_ms": 4453,
-   "kb": 593,
+   "load_ms": 4198,
+   "kb": 597,
    "sideways_px": 0,
    "images": 76,
    "no_alt_attr": 0,
    "errors": []
   },
   "chrome 360 about": {
-   "load_ms": 2269,
+   "load_ms": 2581,
    "kb": 373,
    "sideways_px": 0,
    "images": 11,
@@ -17,23 +17,23 @@
    "errors": []
   },
   "chrome 360 services": {
-   "load_ms": 2429,
-   "kb": 364,
+   "load_ms": 2238,
+   "kb": 365,
    "sideways_px": 0,
    "images": 24,
    "no_alt_attr": 0,
    "errors": []
   },
   "chrome 360 gallery-events": {
-   "load_ms": 2640,
-   "kb": 369,
+   "load_ms": 2536,
+   "kb": 373,
    "sideways_px": 0,
    "images": 94,
    "no_alt_attr": 0,
    "errors": []
   },
   "chrome 360 sanctuary": {
-   "load_ms": 3245,
+   "load_ms": 3328,
    "kb": 391,
    "sideways_px": 0,
    "images": 6,
@@ -41,7 +41,7 @@
    "errors": []
   },
   "chrome 360 contact": {
-   "load_ms": 5409,
+   "load_ms": 3916,
    "kb": 487,
    "sideways_px": 0,
    "images": 5,
@@ -49,7 +49,7 @@
    "errors": []
   },
   "chrome 1366 index": {
-   "load_ms": 2380,
+   "load_ms": 2000,
    "kb": 609,
    "sideways_px": 0,
    "images": 76,
@@ -57,39 +57,39 @@
    "errors": []
   },
   "chrome 1366 about": {
-   "load_ms": 205,
-   "kb": 463,
+   "load_ms": 161,
+   "kb": 367,
    "sideways_px": 0,
    "images": 11,
    "no_alt_attr": 0,
    "errors": []
   },
   "chrome 1366 services": {
-   "load_ms": 193,
-   "kb": 964,
+   "load_ms": 157,
+   "kb": 604,
    "sideways_px": 0,
    "images": 24,
    "no_alt_attr": 0,
    "errors": []
   },
   "chrome 1366 gallery-events": {
-   "load_ms": 165,
-   "kb": 371,
+   "load_ms": 220,
+   "kb": 373,
    "sideways_px": 0,
    "images": 94,
    "no_alt_attr": 0,
    "errors": []
   },
   "chrome 1366 sanctuary": {
-   "load_ms": 230,
-   "kb": 369,
+   "load_ms": 196,
+   "kb": 357,
    "sideways_px": 0,
    "images": 6,
    "no_alt_attr": 0,
    "errors": []
   },
   "chrome 1366 contact": {
-   "load_ms": 6077,
+   "load_ms": 3197,
    "kb": 499,
    "sideways_px": 0,
    "images": 5,
@@ -97,7 +97,7 @@
    "errors": []
   },
   "msedge 360 index": {
-   "load_ms": 459,
+   "load_ms": 395,
    "kb": 546,
    "sideways_px": 0,
    "images": 76,
@@ -105,39 +105,39 @@
    "errors": []
   },
   "msedge 360 about": {
-   "load_ms": 203,
-   "kb": 428,
+   "load_ms": 150,
+   "kb": 373,
    "sideways_px": 0,
    "images": 11,
    "no_alt_attr": 0,
    "errors": []
   },
   "msedge 360 services": {
-   "load_ms": 169,
-   "kb": 437,
+   "load_ms": 153,
+   "kb": 376,
    "sideways_px": 0,
    "images": 24,
    "no_alt_attr": 0,
    "errors": []
   },
   "msedge 360 gallery-events": {
-   "load_ms": 208,
-   "kb": 383,
+   "load_ms": 191,
+   "kb": 371,
    "sideways_px": 0,
    "images": 94,
    "no_alt_attr": 0,
    "errors": []
   },
   "msedge 360 sanctuary": {
-   "load_ms": 203,
-   "kb": 391,
+   "load_ms": 240,
+   "kb": 403,
    "sideways_px": 0,
    "images": 6,
    "no_alt_attr": 0,
    "errors": []
   },
   "msedge 360 contact": {
-   "load_ms": 2384,
+   "load_ms": 1793,
    "kb": 487,
    "sideways_px": 0,
    "images": 5,
@@ -145,47 +145,47 @@
    "errors": []
   },
   "msedge 1366 index": {
-   "load_ms": 2383,
-   "kb": 609,
+   "load_ms": 2062,
+   "kb": 597,
    "sideways_px": 0,
    "images": 76,
    "no_alt_attr": 0,
    "errors": []
   },
   "msedge 1366 about": {
-   "load_ms": 238,
-   "kb": 463,
+   "load_ms": 209,
+   "kb": 451,
    "sideways_px": 0,
    "images": 11,
    "no_alt_attr": 0,
    "errors": []
   },
   "msedge 1366 services": {
-   "load_ms": 255,
-   "kb": 975,
+   "load_ms": 224,
+   "kb": 976,
    "sideways_px": 0,
    "images": 24,
    "no_alt_attr": 0,
    "errors": []
   },
   "msedge 1366 gallery-events": {
-   "load_ms": 192,
-   "kb": 383,
+   "load_ms": 176,
+   "kb": 368,
    "sideways_px": 0,
    "images": 94,
    "no_alt_attr": 0,
    "errors": []
   },
   "msedge 1366 sanctuary": {
-   "load_ms": 228,
-   "kb": 369,
+   "load_ms": 231,
+   "kb": 357,
    "sideways_px": 0,
    "images": 6,
    "no_alt_attr": 0,
    "errors": []
   },
   "msedge 1366 contact": {
-   "load_ms": 2301,
+   "load_ms": 1142,
    "kb": 487,
    "sideways_px": 0,
    "images": 5,
@@ -225,6 +225,7 @@
    "https://www.youtube.com/watch?v=BtqTXrj0EZo",
    "https://www.youtube.com/watch?v=L3YE-NH6C9M",
    "https://www.youtube.com/watch?v=zOiazoSSpTE",
+   "http://127.0.0.1:3200/contact.html#bishop-tucker",
    "http://127.0.0.1:3200/contact.html#directions",
    "https://www.youtube.com/ThornyCroftChapel",
    "https://www.youtube.com/@TCKchapel",
@@ -240,6 +241,7 @@
    "http://127.0.0.1:3200/sanctuary.html",
    "http://127.0.0.1:3200/contact.html",
    "https://www.youtube.com/@tckstream/live",
+   "http://127.0.0.1:3200/contact.html#bishop-tucker",
    "tel:*185*9%23",
    "http://127.0.0.1:3200/contact.html#directions",
    "https://www.youtube.com/ThornyCroftChapel",
@@ -256,8 +258,9 @@
    "http://127.0.0.1:3200/sanctuary.html",
    "http://127.0.0.1:3200/contact.html",
    "https://www.youtube.com/@tckstream/live",
-   "http://127.0.0.1:3200/contact.html#directions",
+   "http://127.0.0.1:3200/contact.html#bishop-tucker",
    "http://127.0.0.1:3200/gallery-events.html#gallery",
+   "http://127.0.0.1:3200/contact.html#directions",
    "https://www.youtube.com/ThornyCroftChapel",
    "https://www.youtube.com/@TCKchapel",
    "http://127.0.0.1:3200/contact.html#email",
@@ -295,6 +298,7 @@
    "https://www.youtube.com/watch?v=j9ENmcaKsmQ",
    "https://www.youtube.com/watch?v=8W_Lt7GN_hQ",
    "https://www.youtube.com/ThornyCroftChapel",
+   "http://127.0.0.1:3200/contact.html#bishop-tucker",
    "http://127.0.0.1:3200/contact.html#directions",
    "https://www.youtube.com/@TCKchapel",
    "http://127.0.0.1:3200/contact.html#email",
@@ -313,6 +317,7 @@
    "mailto:Chaplaincy_admin@ucu.ac.ug?subject=The%20new%20sanctuary",
    "http://127.0.0.1:3200/about.html#give",
    "https://standard.ucu.ac.ug/ucu-laucnches-construction-of-new-chapel/",
+   "http://127.0.0.1:3200/contact.html#bishop-tucker",
    "http://127.0.0.1:3200/contact.html#directions",
    "https://www.youtube.com/ThornyCroftChapel",
    "https://www.youtube.com/@TCKchapel",
@@ -334,6 +339,7 @@
    "https://www.google.com/maps/dir/?api=1&destination=0.3570461,32.7413011",
    "https://www.google.com/maps/dir/?api=1&destination=Bishop+Tucker+Building+Uganda+Christian+University+Mukono",
    "https://www.google.com/maps/dir/?api=1&destination=Uganda+Christian+University+Mukono",
+   "http://127.0.0.1:3200/contact.html#bishop-tucker",
    "https://www.youtube.com/ThornyCroftChapel",
    "https://www.youtube.com/@TCKchapel",
    "http://127.0.0.1:3200/contact.html#directions",
@@ -345,7 +351,7 @@
   "chrome": "158.0.8127.37",
   "msedge": "158.0.4370.45"
  },
- "link_count": 65,
+ "link_count": 66,
  "bad_links": [
   [
    "https://www.youtube.com/@TCKchapel",
