@@ -2,7 +2,7 @@
 
 SYE3104 Software Project Management practical (Advent 2026). Project manager: Opol Charis.
 
-- **Live URL:** not deployed yet (29 November 2026)
+- **Live URL:** https://thornycroftchapelkyaggweucu.netlify.app/
 - **Client / approver:** Chaplain, ThornyCroft Chapel Kyaggwe
 
 ## Folders
@@ -18,8 +18,8 @@ SYE3104 Software Project Management practical (Advent 2026). Project manager: Op
 | `evidence/` | Dated supporting evidence (`YYYY-MM-DD_what`) |
 | `report/` | Final report PDF |
 
-## Status, 29 November 2026 (Day 12)
-Six pages and the admin page are built and pass local tests. Deployment, the Chaplain's approval, written photo consent and phone tests are outstanding.
+## Status, 1 December 2026 (Day 14)
+Six pages are live and pass on a laptop and an Android phone. The Chaplain accepted the site verbally on 30 November; three later requests (CH16 to CH18) follow after submission. Open: live admin sign-in (I21), written photo consent (I22), written acceptance and handover.
 
 ## Run locally
 Open `site/index.html` in a browser, or serve the folder: `npx serve site`.

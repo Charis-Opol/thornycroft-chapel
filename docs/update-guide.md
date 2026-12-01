@@ -1,7 +1,7 @@
 # Update Guide – ThornyCroft Chapel Website
 
 ## For the chapel: the admin page
-1. Open the website address followed by `/admin`, for example `https://your-site.netlify.app/admin`.
+1. Open the website address followed by `/admin`, for example `https://thornycroftchapelkyaggweucu.netlify.app/admin`.
 2. Sign in with your email and password. The first time, open the invitation email and choose a password of at least 10 characters. If you forget it, press **Forgot password**.
 3. Choose **Events**, **Announcements** or **Videos**. Press **Add**, fill in the form and press **Save**. **Edit** and **Delete** are beside every item.
 

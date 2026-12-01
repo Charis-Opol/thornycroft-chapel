@@ -1,0 +1,154 @@
+{
+ "_profile": "Chrome, 360 px, 150 ms latency, 1.6 Mbps down, 750 kbps up, 4x CPU slowdown, empty cache, live site",
+ "before_fix_commit_84f727e": {
+  "index": {
+   "runs_ms": [
+    5848,
+    6048,
+    5319
+   ],
+   "median_ms": 5848
+  },
+  "about": {
+   "runs_ms": [
+    3974,
+    3997,
+    4178
+   ],
+   "median_ms": 3997
+  },
+  "services": {
+   "runs_ms": [
+    4064,
+    3982,
+    4284
+   ],
+   "median_ms": 4064
+  },
+  "gallery-events": {
+   "runs_ms": [
+    4332,
+    4248,
+    4314
+   ],
+   "median_ms": 4314
+  },
+  "sanctuary": {
+   "runs_ms": [
+    4163,
+    4351,
+    4428
+   ],
+   "median_ms": 4351
+  },
+  "contact": {
+   "runs_ms": [
+    4945,
+    4612,
+    4498
+   ],
+   "median_ms": 4612
+  }
+ },
+ "after_fix_commit_4ab535d": {
+  "index": {
+   "runs_ms": [
+    4401,
+    4265,
+    4606
+   ],
+   "median_ms": 4401
+  },
+  "about": {
+   "runs_ms": [
+    3838,
+    4049,
+    4424
+   ],
+   "median_ms": 4049
+  },
+  "services": {
+   "runs_ms": [
+    4110,
+    3585,
+    3463
+   ],
+   "median_ms": 3585
+  },
+  "gallery-events": {
+   "runs_ms": [
+    5229,
+    3866,
+    4260
+   ],
+   "median_ms": 4260
+  },
+  "sanctuary": {
+   "runs_ms": [
+    3887,
+    3904,
+    4297
+   ],
+   "median_ms": 3904
+  },
+  "contact": {
+   "runs_ms": [
+    4056,
+    5423,
+    4252
+   ],
+   "median_ms": 4252
+  }
+ },
+ "local_after_fix": {
+  "index": {
+   "runs_ms": [
+    2568,
+    2520,
+    2580
+   ],
+   "median_ms": 2568
+  },
+  "about": {
+   "runs_ms": [
+    1952,
+    1976,
+    1985
+   ],
+   "median_ms": 1976
+  },
+  "services": {
+   "runs_ms": [
+    2003,
+    1950,
+    2006
+   ],
+   "median_ms": 2003
+  },
+  "gallery-events": {
+   "runs_ms": [
+    2152,
+    2166,
+    2187
+   ],
+   "median_ms": 2166
+  },
+  "sanctuary": {
+   "runs_ms": [
+    2162,
+    2200,
+    2189
+   ],
+   "median_ms": 2189
+  },
+  "contact": {
+   "runs_ms": [
+    2490,
+    2493,
+    2477
+   ],
+   "median_ms": 2490
+  },
+  "_profile": "Chrome, 360 px, 150 ms latency, 1.6 Mbps down, 750 kbps up, 4x CPU slowdown, empty cache, local server"
+ }
+}

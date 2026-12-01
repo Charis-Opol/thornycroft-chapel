@@ -1,6 +1,6 @@
 # Key Decisions Cheat Sheet
 
-Status: 29 November 2026 (Day 12). Every row points to a record.
+Status: 1 December 2026 (Day 14). Every row points to a record.
 
 | Date | Decision | Options considered | Reason | Evidence |
 | --- | --- | --- | --- | --- |
@@ -13,13 +13,14 @@ Status: 29 November 2026 (Day 12). Every row points to a record.
 | 27 Nov | Accept a verbal go-ahead instead of wireframes (CH4) | Stop until a design is signed | Sponsor asked for building to start; the preview is a later control | CH4; preview 30 Nov |
 | 29 Nov | Treat written consent as a launch gate (I5) | Launch on verbal consent | Children are shown; Data Protection and Privacy Act, 2019 | Risk R4 |
 | 29 Nov | Show giving details, take no payments (CH12) | Online giving; nothing | Gives visitors the chapel's own channels without payment handling, which is out of scope | About page; Giving Options card |
+| 30 Nov | Move three Chaplain requests to after submission (CH16 to CH18) | Add them now; refuse them | Each needs a drive of pictures to be reviewed, or a new page; the Chaplain agreed | Change log; verbal, no message on file |
 | 29 Nov | Write late updates openly (I2) | Backdate; leave out | The records must be honest, and a managed delay is a result | Issue log I2 |
 
 ## Numbers to know
 - 14 days, 18 Nov to 1 Dec 2026. 10 work packages. 12 baseline risks, 14 now; biggest is R8 (examinations), 25.
 - Budget: cash UGX 0, in-kind UGX 576,630, contingency UGX 30,000. Spent: UGX 0.
-- SPI: 0.50 (Day 6), 0.34 (Day 10), 0.79 (Day 12).
-- 6 pages, 12 ministries, 22 videos, 66 gallery photos. Slowest page 4.6 s against 5 s.
+- SPI: 0.50 (Day 6), 0.34 (Day 10), 0.79 (Day 12), 0.73 (Day 14).
+- 6 pages, 12 ministries, 22 videos, 66 gallery photos. Slowest page live 4.4 s against 5 s (Home was 5.8 s before the fix of 1 December).
 
 ## If the examiner proposes a delay (for example, the Chaplain is away three days)
 1. State the effect: preview (30 Nov) and acceptance (1 Dec) are on the driving path, with no float. Three days would break Day 14.
@@ -47,4 +48,8 @@ Status: 29 November 2026 (Day 12). Every row points to a record.
 - **Did you know the exam dates? Why was the risk rated so low?** The dates were learned after 17 November. Examinations were still possible, so R8 should have been rated High at the baseline. This is the first lesson learned. Show the timetable.
 - **Why are the updates dated 29 November?** They were not sent on the planned days. They were written on 29 November from dated records and were not backdated.
 - **Your scope request excluded accounts and databases. Why an admin page?** CH1: the Chaplain required it on 19 Nov. It was in the documents sent to the lecturer. A specific approval is not on file.
+- Why is the site live without written consent? The gate in R4 and I5 was not held. There is only a verbal go-ahead (I22). The scope request of 13 November promised consent. Say what is being done and by when.
+- Is the Chaplain satisfied? The Chaplain accepted verbally on 30 November and agreed that three changes come later. There is no written record, so Q9 is reported as not met in writing.
+- Can the chapel edit the site today? Show the result of the latest sign-in test. On 1 December the live sign-in returned 404 (I21). It was not recorded as passed.
+- Were the updates sent? They were written on 29 November. No sending was reported by 1 December (I2).
 - **Did you use AI?** Answer truthfully. Know how each part works before the defence.
