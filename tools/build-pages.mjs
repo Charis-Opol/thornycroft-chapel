@@ -45,7 +45,7 @@ ${preload}  <link rel="stylesheet" href="assets/css/styles.css">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="in">
-    <a class="brand" href="index.html"><img class="tck" src="assets/img/logos/tck.png" alt="Thornycroft Chapel Kyaggwe-UCU, home" width="58" height="57"><img class="ucu" src="assets/img/logos/ucu.png" alt="Uganda Christian University" width="193" height="42"></a>
+    <a class="brand" href="index.html"><img class="tck" src="assets/img/logos/tck.png" alt="Thornycroft Chapel Kyaggwe-UCU, home" width="58" height="57"><img class="ucu" src="assets/img/logos/ucu.webp" alt="Uganda Christian University" width="193" height="42"></a>
     <button class="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
     <nav class="nav" id="nav" aria-label="Main">
 ${NAV.map(([h, n]) => `      <a href="${h}.html"${h === id ? ' aria-current="page"' : ''}>${n.replace('&', '&amp;')}</a>`).join('\n')}
@@ -60,7 +60,7 @@ ${body}
 <footer class="site-footer">
   <div class="wrap">
     <div>
-      <div class="logos"><img src="assets/img/logos/tck.png" alt="" width="84" height="83" loading="lazy"><span class="p"><img src="assets/img/logos/ucu.png" alt="Uganda Christian University" width="202" height="44" loading="lazy"></span></div>
+      <div class="logos"><img src="assets/img/logos/tck.png" alt="" width="84" height="83" loading="lazy"><span class="p"><img src="assets/img/logos/ucu.webp" alt="Uganda Christian University" width="202" height="44" loading="lazy"></span></div>
       <p>Thornycroft Chapel Kyaggwe<br>Uganda Christian University, Mukono</p>
       <p>Chaplaincy offices: <a href="contact.html#bishop-tucker">Bishop Tucker Building</a></p>
     </div>
@@ -132,7 +132,7 @@ page('index', 'Thornycroft Chapel Kyaggwe | Uganda Christian University', 'Worsh
     </div>
     <div class="rose">
       <svg class="ringtext" viewBox="0 0 600 600" aria-hidden="true"><defs><path id="rp" d="M300 300m-274 0a274 274 0 1 1 548 0a274 274 0 1 1-548 0"/></defs><text><textPath href="#rp" textLength="1700">Pastoral care <tspan class="g">✝</tspan> Evangelism <tspan class="g">✝</tspan> Discipleship <tspan class="g">✝</tspan> Pastoral care <tspan class="g">✝</tspan> Evangelism <tspan class="g">✝</tspan> Discipleship <tspan class="g">✝</tspan></textPath></text></svg>
-      <div class="pane">${SL.map(([n, a], i) => `<img class="slide${i ? '' : ' on'}" ${i ? `data-src="assets/img/hero/${n}.webp"` : `src="assets/img/hero/${n}.webp" fetchpriority="high"`} alt="${a}">`).join('')}${EMBLEM}</div>
+      <div class="pane">${SL.map(([n, a], i) => `<img class="slide${i ? '' : ' on'}" ${i ? `data-src="assets/img/hero/${n}.webp"` : `src="assets/img/hero/${n}.webp" srcset="assets/img/hero/${n}-s.webp 720w, assets/img/hero/${n}.webp 1000w" sizes="(max-width:560px) 100vw, 1000px" fetchpriority="high"`} alt="${a}">`).join('')}${EMBLEM}</div>
       ${DOVE()}
       <button class="hold pp" type="button" aria-label="Pause">${PP}</button>
     </div>
@@ -180,12 +180,12 @@ page('index', 'Thornycroft Chapel Kyaggwe | Uganda Christian University', 'Worsh
 
 <section class="sec on-sky motion"><div class="wrap">
   <div class="top"><h2 data-r>The chapel, moving</h2><button class="pz pp" type="button" aria-label="Pause videos">${PP}</button></div>
-  <div class="reels">${[['youth-lawn', 'Youth on the lawn', 'services.html#youth'], ['choir-praise', 'Choir in praise', 'services.html#choir'], ['alpha-reel', 'Alpha in full voice', 'services.html#alpha']].map(([v, n, h]) => `<a href="${h}"><span class="arch"><video muted loop playsinline preload="none" poster="assets/video/${v}.webp" aria-label="${n}, silent clip"><source src="assets/video/${v}.mp4" type="video/mp4"></video></span><span class="cap">${n}</span></a>`).join('')}</div>
+  <div class="reels">${[['youth-lawn', 'Youth on the lawn', 'services.html#youth'], ['choir-praise', 'Choir in praise', 'services.html#choir'], ['alpha-reel', 'Alpha in full voice', 'services.html#alpha']].map(([v, n, h]) => `<a href="${h}"><span class="arch"><video muted loop playsinline preload="none" data-poster="assets/video/${v}.webp" aria-label="${n}, silent clip"><source src="assets/video/${v}.mp4" type="video/mp4"></video></span><span class="cap">${n}</span></a>`).join('')}</div>
 </div></section>
 
 <section class="vista" data-par>${DESIGN('loading="lazy"')}
   <div class="wrap"><h2 data-r>A sanctuary is rising</h2><p data-r style="--i:1">A new home for worship on the main campus, for 1,000 people at a time.</p><div class="btns"><a class="btn gold" href="sanctuary.html">See the new sanctuary</a></div></div>
-</section>`, `  <link rel="preload" as="image" href="assets/img/hero/drums.webp">\n`);
+</section>`, `  <link rel="preload" as="image" href="assets/img/hero/drums.webp" imagesrcset="assets/img/hero/drums-s.webp 720w, assets/img/hero/drums.webp 1000w" imagesizes="(max-width:560px) 100vw, 1000px">\n`);
 
 /* ---------- About ---------- */
 const LEAD = [['PS', 'Rev. Canon Eng. Paul W. Ssembiro', 'University Chaplain', 'Main Campus'], ['MM', 'Rev. Misuseera Mukaddeayigga', 'Assistant Chaplain', 'Main Campus'], ['CO', 'Rev. Caroline Adul Ogweng', 'Assistant Chaplain', 'Kampala Campus'], ['FO', 'Rev. Francis Osire', 'Assistant Chaplain', 'School of Medicine &amp; Dentistry'], ['FS', 'Rev. Dr. Feta Simon', 'Assistant Chaplain', '']];

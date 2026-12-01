@@ -219,7 +219,8 @@
     const vis = new Set(), run = v => !off && vis.has(v) ? v.play().catch(() => { }) : v.pause();
     b.onclick = () => { off = !off; label(); clips.forEach(run); }; label();
     const o = new IntersectionObserver(es => es.forEach(e => { e.isIntersecting ? vis.add(e.target) : vis.delete(e.target); run(e.target); }), { threshold: .2 });
-    clips.forEach(v => o.observe(v));
+    const po = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.poster = e.target.dataset.poster; po.unobserve(e.target); } }), { rootMargin: '600px' });
+    clips.forEach(v => { o.observe(v); po.observe(v); });
   }
 
   /* ---------- Directions ---------- */

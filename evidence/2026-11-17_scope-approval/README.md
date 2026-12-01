@@ -14,5 +14,5 @@ Approving stakeholder: Rev. Canon Eng. Paul Wasswa Ssembiro. No cash expenditure
 ## 17 November 2026, 5:14 PM, lecturer to project manager (reply)
 "This is okay, please share a word document and proceed."
 
-## Planning documents email, project manager to lecturer (date to be confirmed)
-Charter, stakeholder register, WBS, schedule, budget, risk register, communication plan and requirements were attached, with a link to the Trello board. Day 1 was stated as 18 November 2026 and the lecturer was asked to say if a different date had been agreed. Progress updates were promised around Day 6 and Day 10.
+## Planning documents email, project manager to lecturer (on or before 21 November 2026, exact date to be confirmed)
+Charter, stakeholder register, WBS, schedule, budget, risk register, communication plan and requirements were attached, with a link to the Trello board. Day 1 was stated as 18 November 2026 and the lecturer was asked to say if a different date had been agreed. No reply to this email is in the thread (project manager, 30 November). Progress updates were promised around Day 6 and Day 10.

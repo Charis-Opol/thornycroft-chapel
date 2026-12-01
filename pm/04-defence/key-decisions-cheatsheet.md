@@ -10,7 +10,7 @@ Status: 29 November 2026 (Day 12). Every row points to a record.
 | 29 Nov | Publish only what arrived; take videos from YouTube (CH8) | Wait for clips; use low-quality clips | Waiting would break 30 Nov; weak clips lowered quality and were removed | Commits 782b05d, 1986350 |
 | 29 Nov | Netlify Identity and Blobs (CH7) | Git-based editor; one editable file; paid host | Git Gateway deprecated; 15 credits a deploy; editors need no GitHub account; UGX 0 | netlify.toml; issue I6 |
 | 29 Nov | Add the New Sanctuary page, then freeze scope (CH5) | Leave it inside Gallery | A major chapel project with enough published facts to fill a page; build cost was small | site/sanctuary.html |
-| 29 Nov | Accept a verbal go-ahead instead of wireframes (CH4) | Stop until a design is signed | Sponsor asked for building to start; the preview is a later control | CH4; preview 30 Nov |
+| 27 Nov | Accept a verbal go-ahead instead of wireframes (CH4) | Stop until a design is signed | Sponsor asked for building to start; the preview is a later control | CH4; preview 30 Nov |
 | 29 Nov | Treat written consent as a launch gate (I5) | Launch on verbal consent | Children are shown; Data Protection and Privacy Act, 2019 | Risk R4 |
 | 29 Nov | Show giving details, take no payments (CH12) | Online giving; nothing | Gives visitors the chapel's own channels without payment handling, which is out of scope | About page; Giving Options card |
 | 29 Nov | Write late updates openly (I2) | Backdate; leave out | The records must be honest, and a managed delay is a result | Issue log I2 |
@@ -43,8 +43,8 @@ Status: 29 November 2026 (Day 12). Every row points to a record.
 5. Be ready for the follow-up: "You accepted a sixth page. Why not this?" The sixth page was content only, cost nothing and was built in a day. Online giving adds money handling and outside approval.
 
 ## Hard questions to prepare
-- **Why was the build late?** University examinations fell inside the 14 days and took the planned hours (R8, I19). Late content added to it. R8 was in the register but rated 8 and did not name the examinations. The better plan would have put the timetable in the schedule and started with placeholders.
-- **You knew the exam dates. Why was the risk rated so low?** It should have been rated High at the baseline. This is the first lesson learned. Show the timetable.
-- **Why are the updates dated 29 November?** No sent copy was found, and the records were not backdated.
+- **Why was the build late?** Two causes: papers on 23, 24 and 28 November (R8, I19), and waiting for chapel content and requirements (R1, I3). No paper fell on 25 to 27 November, so say plainly that the pages could have been started then with placeholders. R8 was in the register but rated 8 and did not name the examinations. The better plan would have added the paper dates once known and started with placeholders.
+- **Did you know the exam dates? Why was the risk rated so low?** The dates were learned after 17 November. Examinations were still possible, so R8 should have been rated High at the baseline. This is the first lesson learned. Show the timetable.
+- **Why are the updates dated 29 November?** They were not sent on the planned days. They were written on 29 November from dated records and were not backdated.
 - **Your scope request excluded accounts and databases. Why an admin page?** CH1: the Chaplain required it on 19 Nov. It was in the documents sent to the lecturer. A specific approval is not on file.
-- **Did you use AI?** See the statement in the report. Know how each part works before the defence.
+- **Did you use AI?** Answer truthfully. Know how each part works before the defence.
