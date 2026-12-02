@@ -46,10 +46,10 @@ Status: 1 December 2026 (Day 14). Every row points to a record.
 ## Hard questions to prepare
 - **Why was the build late?** Two causes: papers on 23, 24 and 28 November (R8, I19), and waiting for chapel content and requirements (R1, I3). No paper fell on 25 to 27 November, so say plainly that the pages could have been started then with placeholders. R8 was in the register but rated 8 and did not name the examinations. The better plan would have added the paper dates once known and started with placeholders.
 - **Did you know the exam dates? Why was the risk rated so low?** The dates were learned after 17 November. Examinations were still possible, so R8 should have been rated High at the baseline. This is the first lesson learned. Show the timetable.
-- **Why are the updates dated 29 November?** They were not sent on the planned days. They were written on 29 November from dated records and were not backdated.
+- **Why are the updates dated 29 November?** They were given to the Chaplain in person on 26 and 28 November, after the planned days (23 and 27 November). The written versions were compiled on 29 November from dated records and were not backdated.
 - **Your scope request excluded accounts and databases. Why an admin page?** CH1: the Chaplain required it on 19 Nov. It was in the documents sent to the lecturer. A specific approval is not on file.
 - Why is the site live without written consent? The gate in R4 and I5 was not held. There is only a verbal go-ahead (I22). The scope request of 13 November promised consent. Say what is being done and by when.
 - Is the Chaplain satisfied? The Chaplain accepted verbally on 30 November and agreed that three changes come later. There is no written record, so Q9 is reported as not met in writing.
 - Can the chapel edit the site today? Show the result of the latest sign-in test. On 1 December the live sign-in returned 404 (I21). It was not recorded as passed.
-- Were the updates sent? They were written on 29 November. No sending was reported by 1 December (I2).
+- Were the updates given? They were given to the Chaplain in person on 26 and 28 November; there is no written record (I2). The plan had addressed them to the lecturer.
 - **Did you use AI?** Answer truthfully. Know how each part works before the defence.

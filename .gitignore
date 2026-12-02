@@ -5,3 +5,8 @@ Thumbs.db
 *.tmp
 .netlify/
 site/admin/admin.js
+
+# Chaplain message of 1 Dec 2026: private, shown to the assessor only
+evidence/2026-12-01_acceptance/chaplain-message*
+report/OPOL_CHARIS_SYE3104_Final_Report.docx
+report/OPOL_CHARIS_SYE3104_Final_Report.pdf
